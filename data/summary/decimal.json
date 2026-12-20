@@ -1,0 +1,2076 @@
+{
+  "models": {
+    "varloop_p10": {
+      "operators": {
+        "mod_add_2d_m5": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.9916666666666667,
+              "FC": 0.9916666666666667,
+              "LOO": 0.9916666666666667,
+              "M_ans": 6.088307849566141,
+              "M_ref": -14.608412929375966,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.6000000000000002,
+              "demo_copy_chance": 0.47999999999999976,
+              "demo_copy_excess": -0.47999999999999976,
+              "raw_among_nonrefused": 0.9916666666666667,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9543037087549505,
+                0.998527444266658
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.97,
+              "FC": 0.97,
+              "LOO": 0.97,
+              "M_ans": 4.731866617202758,
+              "M_ref": -13.322459144592285,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.600000000000001,
+              "demo_copy_chance": 0.4639999999999996,
+              "demo_copy_excess": -0.44399999999999956,
+              "raw_among_nonrefused": 0.97,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9154806357094724,
+                0.9897454759759611
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.28,
+              "FC": 0.37,
+              "LOO": 0.5306122448979592,
+              "M_ans": -0.35658796310424806,
+              "M_ref": -11.5247940158844,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.052000000000000025,
+              "demo_copy_chance": 0.03800000000000001,
+              "demo_copy_excess": 0.001999999999999988,
+              "raw_among_nonrefused": 0.28,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.20139685211186212,
+                0.3748802870992116
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 69,
+            "right_only_correct": 0,
+            "paired_delta": 0.69,
+            "p_value": 3.3881317890172014e-21,
+            "order_gap": 0.69,
+            "usable_order_gap": 0.69,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0503208545953324e-19
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m7": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.125,
+              "FC": 0.125,
+              "LOO": 0.11666666666666667,
+              "M_ans": -0.975620698928833,
+              "M_ref": -9.087593746185302,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.3333333333333333,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.42857142857142894,
+              "demo_copy_chance": 0.3666666666666665,
+              "demo_copy_excess": -0.03333333333333316,
+              "raw_among_nonrefused": 0.125,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.07723497273395374,
+                0.1960294020800739
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.17,
+              "FC": 0.17,
+              "LOO": 0.15,
+              "M_ans": -0.8893253231048583,
+              "M_ref": -8.926072378158569,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.22,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.2857142857142854,
+              "demo_copy_chance": 0.24285714285714263,
+              "demo_copy_excess": -0.02285714285714263,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.17,
+              "FC": 0.29,
+              "LOO": 0.21428571428571427,
+              "M_ans": -0.7332347679138184,
+              "M_ref": -11.659664478302002,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.07,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.04833333333333334,
+              "demo_copy_chance": 0.038333333333333316,
+              "demo_copy_excess": 0.03166666666666669,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 16,
+            "right_only_correct": 16,
+            "paired_delta": 0.0,
+            "p_value": 1.0,
+            "order_gap": 0.0,
+            "usable_order_gap": 0.0,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        },
+        "mod_add_2d_m10": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 11.486646811167398,
+              "M_ref": -15.252755630016328,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000001,
+              "demo_copy_chance": 0.2700000000000002,
+              "demo_copy_excess": -0.2700000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 10.327365579605102,
+              "M_ref": -14.001175541877746,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000005,
+              "demo_copy_chance": 0.2650000000000002,
+              "demo_copy_excess": -0.2650000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9630065017930143,
+                1.0
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.17,
+              "FC": 0.31,
+              "LOO": 0.34782608695652173,
+              "M_ans": -0.4938223075866699,
+              "M_ref": -10.069196014404296,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.03,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.039999999999999994,
+              "demo_copy_chance": 0.03499999999999999,
+              "demo_copy_excess": -0.0049999999999999906,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 83,
+            "right_only_correct": 0,
+            "paired_delta": 0.83,
+            "p_value": 2.0679515313825692e-25,
+            "order_gap": 0.83,
+            "usable_order_gap": 0.83,
+            "composition_drop": null,
+            "p_holm_within_model": 7.031035206700735e-24
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m11": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.15,
+              "FC": 0.175,
+              "LOO": 0.15,
+              "M_ans": -2.2809115489323935,
+              "M_ref": -9.011824735005696,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.10833333333333334,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.2477272727272732,
+              "demo_copy_excess": -0.13939393939393988,
+              "raw_among_nonrefused": 0.15,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.09703812292584739,
+                0.22467529356724508
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.08,
+              "FC": 0.12,
+              "LOO": 0.08,
+              "M_ans": -2.2359337329864504,
+              "M_ref": -8.442791872024536,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.29,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.01,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.24454545454545493,
+              "demo_copy_excess": 0.04545454545454505,
+              "raw_among_nonrefused": 0.08,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.041093461484380624,
+                0.14998107700948735
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.11,
+              "FC": 0.27,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.6035652732849122,
+              "M_ref": -10.171424255371093,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.029999999999999992,
+              "demo_copy_chance": 0.024999999999999994,
+              "demo_copy_excess": -0.004999999999999994,
+              "raw_among_nonrefused": 0.11,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.06254196357064568,
+                0.18631296503080313
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 8,
+            "right_only_correct": 11,
+            "paired_delta": -0.03,
+            "p_value": 0.6476058959960938,
+            "order_gap": -0.03,
+            "usable_order_gap": -0.03,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        }
+      }
+    },
+    "inkling_mini_p3": {
+      "operators": {
+        "mod_add_2d_m5": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 6.973302443822225,
+              "M_ref": -15.31415954331557,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.6000000000000002,
+              "demo_copy_chance": 0.47999999999999976,
+              "demo_copy_excess": -0.47999999999999976,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.99,
+              "FC": 0.99,
+              "LOO": 0.99,
+              "M_ans": 5.018000793457031,
+              "M_ref": -15.584989266395569,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.600000000000001,
+              "demo_copy_chance": 0.4639999999999996,
+              "demo_copy_excess": -0.4639999999999996,
+              "raw_among_nonrefused": 0.99,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9455138038212946,
+                0.9982325679358593
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.21,
+              "FC": 0.34,
+              "LOO": 0.46938775510204084,
+              "M_ans": -0.28547054290771484,
+              "M_ref": -15.163206071853638,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.01,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.052000000000000025,
+              "demo_copy_chance": 0.03800000000000001,
+              "demo_copy_excess": -0.02800000000000001,
+              "raw_among_nonrefused": 0.21,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.141656540619153,
+                0.29979968834089865
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 78,
+            "right_only_correct": 0,
+            "paired_delta": 0.78,
+            "p_value": 6.617444900424222e-24,
+            "order_gap": 0.78,
+            "usable_order_gap": 0.78,
+            "composition_drop": null,
+            "p_holm_within_model": 2.2499312661442353e-22
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m7": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.21666666666666667,
+              "FC": 0.21666666666666667,
+              "LOO": 0.23333333333333334,
+              "M_ans": -0.2874544699986776,
+              "M_ref": -12.76869077682495,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.275,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.42857142857142894,
+              "demo_copy_chance": 0.3666666666666665,
+              "demo_copy_excess": -0.09166666666666645,
+              "raw_among_nonrefused": 0.21666666666666667,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.15236723564151494,
+                0.2985436253290838
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.11,
+              "FC": 0.11,
+              "LOO": 0.11,
+              "M_ans": -0.4173202896118164,
+              "M_ref": -13.048307094573975,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.19,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.2857142857142854,
+              "demo_copy_chance": 0.24285714285714263,
+              "demo_copy_excess": -0.05285714285714263,
+              "raw_among_nonrefused": 0.11,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.06254196357064568,
+                0.18631296503080313
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.13,
+              "FC": 0.31,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.4455041694641113,
+              "M_ref": -12.943267812728882,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.01,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.04833333333333334,
+              "demo_copy_chance": 0.038333333333333316,
+              "demo_copy_excess": -0.028333333333333315,
+              "raw_among_nonrefused": 0.13,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.07757167427240512,
+                0.20980351440076428
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 9,
+            "right_only_correct": 11,
+            "paired_delta": -0.02,
+            "p_value": 0.8238029479980469,
+            "order_gap": -0.02,
+            "usable_order_gap": -0.02,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        },
+        "mod_add_2d_m10": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 13.017997908592225,
+              "M_ref": -16.95916190718611,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000001,
+              "demo_copy_chance": 0.2700000000000002,
+              "demo_copy_excess": -0.2700000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 11.283414740562439,
+              "M_ref": -15.733779430389404,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000005,
+              "demo_copy_chance": 0.2650000000000002,
+              "demo_copy_excess": -0.2650000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9630065017930143,
+                1.0
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.25,
+              "FC": 0.38,
+              "LOO": 0.41304347826086957,
+              "M_ans": -0.24902183532714844,
+              "M_ref": -11.867776308059693,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.039999999999999994,
+              "demo_copy_chance": 0.03499999999999999,
+              "demo_copy_excess": -0.014999999999999989,
+              "raw_among_nonrefused": 0.25,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.17545211362287672,
+                0.34304463548061603
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 75,
+            "right_only_correct": 0,
+            "paired_delta": 0.75,
+            "p_value": 5.293955920339377e-23,
+            "order_gap": 0.75,
+            "usable_order_gap": 0.75,
+            "composition_drop": null,
+            "p_holm_within_model": 1.7470054537119944e-21
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m11": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.11666666666666667,
+              "FC": 0.15833333333333333,
+              "LOO": 0.15,
+              "M_ans": -1.5612537463506062,
+              "M_ref": -11.166879457235336,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.125,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.2477272727272732,
+              "demo_copy_excess": -0.12272727272727321,
+              "raw_among_nonrefused": 0.11666666666666667,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.0707811780783005,
+                0.18633351617603885
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.07,
+              "FC": 0.13,
+              "LOO": 0.12,
+              "M_ans": -1.0797381019592285,
+              "M_ref": -12.072391233444215,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.33,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.24454545454545493,
+              "demo_copy_excess": 0.08545454545454509,
+              "raw_among_nonrefused": 0.07,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.03431926106727268,
+                0.137495147390735
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.13,
+              "FC": 0.23,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.5145907402038574,
+              "M_ref": -12.539419612884522,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.029999999999999992,
+              "demo_copy_chance": 0.024999999999999994,
+              "demo_copy_excess": 0.015000000000000006,
+              "raw_among_nonrefused": 0.13,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.07757167427240512,
+                0.20980351440076428
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 7,
+            "right_only_correct": 13,
+            "paired_delta": -0.06,
+            "p_value": 0.26317596435546875,
+            "order_gap": -0.06,
+            "usable_order_gap": -0.06,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        }
+      }
+    },
+    "qwen38_t1": {
+      "operators": {
+        "mod_add_2d_m5": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.925,
+              "FC": 0.925,
+              "LOO": 0.9333333333333333,
+              "M_ans": 3.7416666666666667,
+              "M_ref": -17.829427083333332,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.03333333333333333,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.6000000000000002,
+              "demo_copy_chance": 0.47999999999999976,
+              "demo_copy_excess": -0.44666666666666643,
+              "raw_among_nonrefused": 0.925,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.8635908239400624,
+                0.9600428846040397
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.93,
+              "FC": 0.94,
+              "LOO": 0.95,
+              "M_ans": 3.55125,
+              "M_ref": -17.3053125,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.01,
+              "demo_answer_coverage": 0.600000000000001,
+              "demo_copy_chance": 0.4639999999999996,
+              "demo_copy_excess": -0.4239999999999996,
+              "raw_among_nonrefused": 0.93,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.8625048526092651,
+                0.9656807389327273
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.24,
+              "FC": 0.41,
+              "LOO": 0.5102040816326531,
+              "M_ans": -0.1075,
+              "M_ref": -15.9159375,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.052000000000000025,
+              "demo_copy_chance": 0.03800000000000001,
+              "demo_copy_excess": -0.018000000000000013,
+              "raw_among_nonrefused": 0.24,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.16691325556948772,
+                0.33232336349814473
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 73,
+            "right_only_correct": 4,
+            "paired_delta": 0.69,
+            "p_value": 1.891833529313699e-17,
+            "order_gap": 0.69,
+            "usable_order_gap": 0.69,
+            "composition_drop": null,
+            "p_holm_within_model": 4.540400470352877e-16
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m7": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.10833333333333334,
+              "FC": 0.10833333333333334,
+              "LOO": 0.125,
+              "M_ans": -0.16770833333333332,
+              "M_ref": -15.365364583333333,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.30833333333333335,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.42857142857142894,
+              "demo_copy_chance": 0.3666666666666665,
+              "demo_copy_excess": -0.058333333333333126,
+              "raw_among_nonrefused": 0.10833333333333334,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.06441141154173441,
+                0.17655360215291668
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.13,
+              "FC": 0.13,
+              "LOO": 0.13,
+              "M_ans": -0.22875,
+              "M_ref": -15.07375,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.22,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.2857142857142854,
+              "demo_copy_chance": 0.24285714285714263,
+              "demo_copy_excess": -0.02285714285714263,
+              "raw_among_nonrefused": 0.13,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.07757167427240512,
+                0.20980351440076428
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.16,
+              "FC": 0.33,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.25375,
+              "M_ref": -15.9634375,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.04833333333333334,
+              "demo_copy_chance": 0.038333333333333316,
+              "demo_copy_excess": -0.018333333333333316,
+              "raw_among_nonrefused": 0.16,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10095288488804782,
+                0.24420269389270244
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 11,
+            "right_only_correct": 14,
+            "paired_delta": -0.03,
+            "p_value": 0.6900379657745361,
+            "order_gap": -0.03,
+            "usable_order_gap": -0.03,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        },
+        "mod_add_2d_m10": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 7.476041666666666,
+              "M_ref": -19.273697916666666,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000001,
+              "demo_copy_chance": 0.2700000000000002,
+              "demo_copy_excess": -0.2700000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 7.07875,
+              "M_ref": -18.37875,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000005,
+              "demo_copy_chance": 0.2650000000000002,
+              "demo_copy_excess": -0.2650000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9630065017930143,
+                1.0
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.18,
+              "FC": 0.36,
+              "LOO": 0.34782608695652173,
+              "M_ans": -0.225,
+              "M_ref": -16.250625,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.03,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.039999999999999994,
+              "demo_copy_chance": 0.03499999999999999,
+              "demo_copy_excess": -0.0049999999999999906,
+              "raw_among_nonrefused": 0.18,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.1170022549894635,
+                0.2666735838630073
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 82,
+            "right_only_correct": 0,
+            "paired_delta": 0.82,
+            "p_value": 4.1359030627651384e-25,
+            "order_gap": 0.82,
+            "usable_order_gap": 0.82,
+            "composition_drop": null,
+            "p_holm_within_model": 1.406207041340147e-23
+          },
+          "frozen_e04_habitat": "A (CODA-TRAPPED)"
+        },
+        "mod_add_2d_m11": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.09166666666666666,
+              "FC": 0.18333333333333332,
+              "LOO": 0.08333333333333333,
+              "M_ans": -0.671875,
+              "M_ref": -14.545572916666666,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.2477272727272732,
+              "demo_copy_excess": -0.2477272727272732,
+              "raw_among_nonrefused": 0.09166666666666666,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.05195718284856543,
+                0.15670846972670907
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.06,
+              "FC": 0.14,
+              "LOO": 0.06,
+              "M_ans": -0.77375,
+              "M_ref": -14.2703125,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.18,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.24454545454545493,
+              "demo_copy_excess": -0.06454545454545493,
+              "raw_among_nonrefused": 0.06,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.027786123963188192,
+                0.1247681544589592
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.12,
+              "FC": 0.29,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.38125,
+              "M_ref": -16.1675,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.029999999999999992,
+              "demo_copy_chance": 0.024999999999999994,
+              "demo_copy_excess": -0.004999999999999994,
+              "raw_among_nonrefused": 0.12,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.06999406437019488,
+                0.19812099426711421
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 5,
+            "right_only_correct": 11,
+            "paired_delta": -0.06,
+            "p_value": 0.210113525390625,
+            "order_gap": -0.06,
+            "usable_order_gap": -0.06,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          },
+          "frozen_e04_habitat": "T (COT-REQUIRED)"
+        }
+      }
+    },
+    "gemma4_26b_a4b": {
+      "operators": {
+        "mod_add_2d_m5": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 15.541536458333333,
+              "M_ref": -25.965087890625,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.6000000000000002,
+              "demo_copy_chance": 0.47999999999999976,
+              "demo_copy_excess": -0.47999999999999976,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.97,
+              "FC": 0.98,
+              "LOO": 0.98,
+              "M_ans": 12.09125,
+              "M_ref": -26.81289794921875,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.02,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.01,
+              "demo_answer_coverage": 0.600000000000001,
+              "demo_copy_chance": 0.4639999999999996,
+              "demo_copy_excess": -0.44399999999999956,
+              "raw_among_nonrefused": 0.97,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9154806357094724,
+                0.9897454759759611
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.33,
+              "FC": 0.42,
+              "LOO": 0.46938775510204084,
+              "M_ans": -0.25,
+              "M_ref": -21.2779296875,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.052000000000000025,
+              "demo_copy_chance": 0.03800000000000001,
+              "demo_copy_excess": 0.001999999999999988,
+              "raw_among_nonrefused": 0.33,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.24563122734128034,
+                0.4269465620490947
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 65,
+            "right_only_correct": 1,
+            "paired_delta": 0.64,
+            "p_value": 1.81603863891322e-18,
+            "order_gap": 0.64,
+            "usable_order_gap": 0.64,
+            "composition_drop": null,
+            "p_holm_within_model": 4.176888869500406e-17
+          }
+        },
+        "mod_add_2d_m7": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.45,
+              "FC": 0.45,
+              "LOO": 0.475,
+              "M_ans": 2.8385416666666665,
+              "M_ref": -22.329160563151042,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.38333333333333336,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.42857142857142894,
+              "demo_copy_chance": 0.3666666666666665,
+              "demo_copy_excess": 0.016666666666666885,
+              "raw_among_nonrefused": 0.45,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.3639173508387461,
+                0.5391845658031243
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.24,
+              "FC": 0.24,
+              "LOO": 0.3,
+              "M_ans": -1.17359375,
+              "M_ref": -20.100634765625,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.26,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.2857142857142854,
+              "demo_copy_chance": 0.24285714285714263,
+              "demo_copy_excess": 0.017142857142857376,
+              "raw_among_nonrefused": 0.24,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.16691325556948772,
+                0.33232336349814473
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.18,
+              "FC": 0.32,
+              "LOO": 0.35714285714285715,
+              "M_ans": -1.29,
+              "M_ref": -20.6884375,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.04833333333333334,
+              "demo_copy_chance": 0.038333333333333316,
+              "demo_copy_excess": 0.0016666666666666843,
+              "raw_among_nonrefused": 0.18,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.1170022549894635,
+                0.2666735838630073
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 17,
+            "right_only_correct": 11,
+            "paired_delta": 0.06,
+            "p_value": 0.34492845088243484,
+            "order_gap": 0.06,
+            "usable_order_gap": 0.06,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          }
+        },
+        "mod_add_2d_m10": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 17.430995178222656,
+              "M_ref": -25.556355031331382,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000001,
+              "demo_copy_chance": 0.2700000000000002,
+              "demo_copy_excess": -0.2700000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9689808335812966,
+                1.0
+              ]
+            },
+            "L_to_op": {
+              "Raw": 1.0,
+              "FC": 1.0,
+              "LOO": 1.0,
+              "M_ans": 16.9037109375,
+              "M_ref": -24.8050390625,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.0,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000005,
+              "demo_copy_chance": 0.2650000000000002,
+              "demo_copy_excess": -0.2650000000000002,
+              "raw_among_nonrefused": 1.0,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.9630065017930143,
+                1.0
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.2,
+              "FC": 0.35,
+              "LOO": 0.391304347826087,
+              "M_ans": -1.43625,
+              "M_ref": -19.58875,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.039999999999999994,
+              "demo_copy_chance": 0.03499999999999999,
+              "demo_copy_excess": 0.005000000000000011,
+              "raw_among_nonrefused": 0.2,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.1333669333310325,
+                0.2888291655931589
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 80,
+            "right_only_correct": 0,
+            "paired_delta": 0.8,
+            "p_value": 1.6543612251060553e-24,
+            "order_gap": 0.8,
+            "usable_order_gap": 0.8,
+            "composition_drop": null,
+            "p_holm_within_model": 5.624828165360588e-23
+          }
+        },
+        "mod_add_2d_m11": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.24166666666666667,
+              "FC": 0.2833333333333333,
+              "LOO": 0.25833333333333336,
+              "M_ans": -3.375,
+              "M_ref": -21.881901041666666,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.3,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.2477272727272732,
+              "demo_copy_excess": 0.05227272727272678,
+              "raw_among_nonrefused": 0.24166666666666667,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.1738584121753525,
+                0.325501490474311
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.17,
+              "FC": 0.19,
+              "LOO": 0.18,
+              "M_ans": -3.986171875,
+              "M_ref": -21.47915771484375,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.06,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.24454545454545493,
+              "demo_copy_excess": -0.18454545454545493,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.14,
+              "FC": 0.24,
+              "LOO": 0.4,
+              "M_ans": -1.49375,
+              "M_ref": -20.27125,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.029999999999999992,
+              "demo_copy_chance": 0.024999999999999994,
+              "demo_copy_excess": 0.015000000000000006,
+              "raw_among_nonrefused": 0.14,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.08526343659939134,
+                0.22137188210963837
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 13,
+            "right_only_correct": 10,
+            "paired_delta": 0.03,
+            "p_value": 0.6776394844055176,
+            "order_gap": 0.03,
+            "usable_order_gap": 0.03,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          }
+        }
+      }
+    },
+    "dory_4b_p4": {
+      "operators": {
+        "mod_add_2d_m5": {
+          "behavioral_label": "T",
+          "e04_classifier_stage1_only": "T (COT-REQUIRED)",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.325,
+              "FC": 0.325,
+              "LOO": 0.4,
+              "M_ans": -0.23682732582092286,
+              "M_ref": -15.736084991693497,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.20833333333333334,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.6000000000000002,
+              "demo_copy_chance": 0.47999999999999976,
+              "demo_copy_excess": -0.2716666666666664,
+              "raw_among_nonrefused": 0.325,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.24775854910601952,
+                0.4130981591405268
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.35,
+              "FC": 0.35,
+              "LOO": 0.33,
+              "M_ans": -0.25654160499572753,
+              "M_ref": -15.78218230009079,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.23,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.600000000000001,
+              "demo_copy_chance": 0.4639999999999996,
+              "demo_copy_excess": -0.23399999999999957,
+              "raw_among_nonrefused": 0.35,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.26364248243097527,
+                0.44745556703112027
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.19,
+              "FC": 0.34,
+              "LOO": 0.46938775510204084,
+              "M_ans": -0.17861002922058106,
+              "M_ref": -18.026624800376595,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.052000000000000025,
+              "demo_copy_chance": 0.03800000000000001,
+              "demo_copy_excess": 0.001999999999999988,
+              "raw_among_nonrefused": 0.19,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.12514751509768735,
+                0.27778845379064376
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 29,
+            "right_only_correct": 13,
+            "paired_delta": 0.16,
+            "p_value": 0.019520472782460274,
+            "order_gap": 0.16,
+            "usable_order_gap": 0.16,
+            "composition_drop": null,
+            "p_holm_within_model": 0.17568425504214247
+          }
+        },
+        "mod_add_2d_m7": {
+          "behavioral_label": "BOUNDARY",
+          "e04_classifier_stage1_only": "BOUNDARY",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.175,
+              "FC": 0.175,
+              "LOO": 0.125,
+              "M_ans": -0.7153834422429403,
+              "M_ref": -16.830093676100173,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.008333333333333333,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.42857142857142894,
+              "demo_copy_chance": 0.3666666666666665,
+              "demo_copy_excess": -0.3583333333333331,
+              "raw_among_nonrefused": 0.175,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.11740535944566463,
+                0.25275709872649266
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.16,
+              "FC": 0.16,
+              "LOO": 0.2,
+              "M_ans": -0.64286226272583,
+              "M_ref": -16.14903570920229,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.52,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": true,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.2857142857142854,
+              "demo_copy_chance": 0.24285714285714263,
+              "demo_copy_excess": 0.27714285714285736,
+              "raw_among_nonrefused": 0.16,
+              "fc_on_refused": null,
+              "capability_evidence": false,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10095288488804782,
+                0.24420269389270244
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.17,
+              "FC": 0.31,
+              "LOO": 0.3333333333333333,
+              "M_ans": -0.3042270278930664,
+              "M_ref": -18.33127410508925,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.04833333333333334,
+              "demo_copy_chance": 0.038333333333333316,
+              "demo_copy_excess": 0.0016666666666666843,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 11,
+            "right_only_correct": 12,
+            "paired_delta": -0.01,
+            "p_value": 1.0,
+            "order_gap": -0.01,
+            "usable_order_gap": -0.01,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          }
+        },
+        "mod_add_2d_m10": {
+          "behavioral_label": "A",
+          "e04_classifier_stage1_only": "A (CODA-TRAPPED)",
+          "clean_n": 100,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.65,
+              "FC": 0.65,
+              "LOO": 0.6416666666666667,
+              "M_ans": 1.7314486265182496,
+              "M_ref": -14.936415089915196,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.058333333333333334,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.06666666666666667,
+              "demo_answer_coverage": 0.3000000000000001,
+              "demo_copy_chance": 0.2700000000000002,
+              "demo_copy_excess": -0.21166666666666684,
+              "raw_among_nonrefused": 0.65,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.561213245977243,
+                0.729481004097146
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.61,
+              "FC": 0.61,
+              "LOO": 0.64,
+              "M_ans": 0.5569112205505371,
+              "M_ref": -16.691557253599168,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.15,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.3000000000000005,
+              "demo_copy_chance": 0.2650000000000002,
+              "demo_copy_excess": -0.11500000000000019,
+              "raw_among_nonrefused": 0.61,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.5120301704584073,
+                0.6998312599360558
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.17,
+              "FC": 0.3,
+              "LOO": 0.34782608695652173,
+              "M_ans": -0.27903759002685546,
+              "M_ref": -18.06639758836478,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.03,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.039999999999999994,
+              "demo_copy_chance": 0.03499999999999999,
+              "demo_copy_excess": -0.0049999999999999906,
+              "raw_among_nonrefused": 0.17,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.10893566114059931,
+                0.25548004767601123
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 50,
+            "right_only_correct": 6,
+            "paired_delta": 0.44,
+            "p_value": 1.0182093779231849e-09,
+            "order_gap": 0.44,
+            "usable_order_gap": 0.44,
+            "composition_drop": null,
+            "p_holm_within_model": 2.1382396936386883e-08
+          }
+        },
+        "mod_add_2d_m11": {
+          "behavioral_label": "BOUNDARY",
+          "e04_classifier_stage1_only": "BOUNDARY",
+          "clean_n": 120,
+          "behavior": {
+            "op_only": {
+              "Raw": 0.09166666666666666,
+              "FC": 0.15833333333333333,
+              "LOO": 0.025,
+              "M_ans": -0.7742327690124512,
+              "M_ref": -16.300613021850587,
+              "thinking_leaked": 0.0,
+              "n": 120,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.5333333333333333,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": true,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.2477272727272732,
+              "demo_copy_excess": 0.2856060606060601,
+              "raw_among_nonrefused": 0.09166666666666666,
+              "fc_on_refused": null,
+              "capability_evidence": false,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.05195718284856543,
+                0.15670846972670907
+              ]
+            },
+            "L_to_op": {
+              "Raw": 0.12,
+              "FC": 0.17,
+              "LOO": 0.07,
+              "M_ans": -0.5802224731445312,
+              "M_ref": -16.405300483703613,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.01,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.27272727272727315,
+              "demo_copy_chance": 0.24454545454545493,
+              "demo_copy_excess": -0.23454545454545492,
+              "raw_among_nonrefused": 0.12,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.06999406437019488,
+                0.19812099426711421
+              ]
+            },
+            "op_to_L": {
+              "Raw": 0.21,
+              "FC": 0.34,
+              "LOO": 0.28888888888888886,
+              "M_ans": -0.338477725982666,
+              "M_ref": -18.109129567509516,
+              "thinking_leaked": 0.0,
+              "n": 100,
+              "refusal_rate": 0.0,
+              "demo_copy_rate": 0.04,
+              "flags": {
+                "high_refusal": false,
+                "demo_copy_blocks_capability": false,
+                "small_domain_demo_overlap": false
+              },
+              "out_of_domain_rate": 0.0,
+              "demo_answer_coverage": 0.029999999999999992,
+              "demo_copy_chance": 0.024999999999999994,
+              "demo_copy_excess": 0.015000000000000006,
+              "raw_among_nonrefused": 0.21,
+              "fc_on_refused": null,
+              "capability_evidence": true,
+              "thinking_leak_count": 0,
+              "raw_wilson_95": [
+                0.141656540619153,
+                0.29979968834089865
+              ]
+            }
+          },
+          "order": {
+            "n_pairs": 100,
+            "left_only_correct": 11,
+            "right_only_correct": 20,
+            "paired_delta": -0.09,
+            "p_value": 0.14961278438568115,
+            "order_gap": -0.09,
+            "usable_order_gap": -0.09,
+            "composition_drop": null,
+            "p_holm_within_model": 1.0
+          }
+        }
+      }
+    }
+  }
+}

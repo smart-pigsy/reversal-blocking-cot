@@ -1,0 +1,22 @@
+{
+  "trajectory": [
+    4,
+    17,
+    0,
+    18
+  ],
+  "writing_tokens": 6,
+  "writing": [
+    [
+      1,
+      24,
+      24
+    ],
+    [
+      0,
+      9,
+      24
+    ]
+  ],
+  "caesar_within_one_pct": 85
+}

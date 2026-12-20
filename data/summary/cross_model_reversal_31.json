@@ -1,0 +1,3738 @@
+{
+  "models": [
+    {
+      "id": "dory_4b_p4",
+      "label": "Dory-4B (p=4)",
+      "size": "4B",
+      "family": "Dory",
+      "arch": "looped",
+      "group": "looped",
+      "rb_hits": 4,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "caesar_shift": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.8,
+          "fwd_n": 30,
+          "fwd_acc": 0.7,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 0.1,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0333,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0333,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "sensenova_9b_r2",
+      "label": "SenseNova-9B (p=2)",
+      "size": "9B",
+      "family": "SenseNova",
+      "arch": "looped",
+      "group": "looped",
+      "rb_hits": 5,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 0.9333,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.6667,
+          "rev_n": 30,
+          "rev_acc": 0.1333
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0667,
+          "rev_n": 30,
+          "rev_acc": 0.1333
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1,
+          "fwd_n": 30,
+          "fwd_acc": 0.1667,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "inkling_mini_p3",
+      "label": "Inkling 2 Mini (p=3)",
+      "size": "26B",
+      "family": "TML",
+      "arch": "looped",
+      "group": "looped",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 86.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 86.67,
+          "single_n": 30,
+          "single_acc": 0.8,
+          "fwd_n": 30,
+          "fwd_acc": 0.9333,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 70.0,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 0.8,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.2,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1,
+          "fwd_n": 30,
+          "fwd_acc": 0.1,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0333,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "varloop_p10",
+      "label": "varloop (p=10)",
+      "size": "26B",
+      "family": "TML",
+      "arch": "looped",
+      "group": "looped",
+      "rb_hits": 5,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 30,
+          "single_acc": 0.8,
+          "fwd_n": 30,
+          "fwd_acc": 0.9333,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.9,
+          "fwd_n": 30,
+          "fwd_acc": 0.7333,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0667,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1,
+          "fwd_n": 30,
+          "fwd_acc": 0.0667,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "qwen35_4b",
+      "label": "Qwen3.5-4B",
+      "size": "4B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 4,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "caesar_shift": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.4667,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 0.1333,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.1,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "qwen35_9b",
+      "label": "Qwen3.5-9B",
+      "size": "9B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 5,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 73.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2667
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 0.2667,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.1333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0667,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0667,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "gemma4_26b_a4b",
+      "label": "Gemma-4-26B-A4B",
+      "size": "25B",
+      "family": "Gemma",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 86.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.9,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.3333,
+          "fwd_n": 30,
+          "fwd_acc": 0.3333,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.5,
+          "fwd_n": 30,
+          "fwd_acc": 0.5,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0333,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "qwen38_27b",
+      "label": "Qwen3.8-27B",
+      "size": "27B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 73.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2667
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.9667,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.1,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "gemma4_31b",
+      "label": "Gemma-4-31B",
+      "size": "31B",
+      "family": "Gemma",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 70.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.3
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 63.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.3667
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.6667,
+          "fwd_n": 30,
+          "fwd_acc": 0.7333,
+          "rev_n": 30,
+          "rev_acc": 0.1333
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4667,
+          "fwd_n": 30,
+          "fwd_acc": 0.4667,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0333,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "qwen4_35b_a3b",
+      "label": "Qwen4-35B-A3B",
+      "size": "35B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.6667,
+          "fwd_n": 30,
+          "fwd_acc": 0.6333,
+          "rev_n": 30,
+          "rev_acc": 0.1
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.3667,
+          "fwd_n": 30,
+          "fwd_acc": 0.2333,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.0,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "sage_a15",
+      "label": "Sage-A15",
+      "size": "35B",
+      "family": "Sage",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "skipped_hard",
+          "gap_pp": null
+        }
+      }
+    },
+    {
+      "id": "qwen35_122b",
+      "label": "Qwen3.5-122B",
+      "size": "122B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 5,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.5667,
+          "fwd_n": 30,
+          "fwd_acc": 0.4667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.2
+        }
+      }
+    },
+    {
+      "id": "qwen38_flash",
+      "label": "Qwen3.8-Flash",
+      "size": "125B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 30,
+          "fwd_acc": 0.3,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2667,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "qwen35_397b",
+      "label": "Qwen3.5-397B",
+      "size": "397B",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 66.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.3333
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.8333,
+          "fwd_n": 30,
+          "fwd_acc": 0.7667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.3,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "intern_s2",
+      "label": "Intern-S2",
+      "size": "397B",
+      "family": "Intern",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 7,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2333
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 46.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.5333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 30,
+          "single_acc": 0.8333,
+          "fwd_n": 30,
+          "fwd_acc": 0.8333,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4667,
+          "fwd_n": 30,
+          "fwd_acc": 0.4,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "minimax_m3",
+      "label": "MiniMax-M3",
+      "size": "428B",
+      "family": "MiniMax",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 7,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.2667,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "glm_5",
+      "label": "GLM-5",
+      "size": "744B",
+      "family": "GLM",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2333
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.7333,
+          "fwd_n": 30,
+          "fwd_acc": 0.7333,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4333,
+          "fwd_n": 10,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "glm_51",
+      "label": "GLM-5.1",
+      "size": "744B",
+      "family": "GLM",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 83.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 76.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.7667,
+          "fwd_n": 30,
+          "fwd_acc": 0.8,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4,
+          "fwd_n": 10,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.1
+        }
+      }
+    },
+    {
+      "id": "glm_52",
+      "label": "GLM-5.2",
+      "size": "744B",
+      "family": "GLM",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 7,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 0.8333,
+          "fwd_n": 30,
+          "fwd_acc": 0.9,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.6333,
+          "fwd_n": 30,
+          "fwd_acc": 0.5667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "kimi_k25",
+      "label": "Kimi-K2.5",
+      "size": "1T",
+      "family": "Kimi",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4667,
+          "fwd_n": 30,
+          "fwd_acc": 0.4333,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.7667,
+          "fwd_n": 30,
+          "fwd_acc": 0.7,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "kimi_k26",
+      "label": "Kimi-K2.6",
+      "size": "1T",
+      "family": "Kimi",
+      "arch": "non_looped",
+      "group": "open_common",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "sub_2d": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "floordiv_7": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mod_mul_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 30,
+          "fwd_acc": 0.5667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.7333,
+          "fwd_n": 30,
+          "fwd_acc": 0.5667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "hy4",
+      "label": "HY-4",
+      "size": "770B",
+      "family": "HY",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 3,
+      "cells": {
+        "add_2d_carry": {
+          "status": "rb",
+          "gap_pp": 40.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6
+        },
+        "sub_2d": {
+          "status": "partial",
+          "gap_pp": 23.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7667
+        },
+        "mul_const7": {
+          "status": "partial",
+          "gap_pp": 36.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6333
+        },
+        "floordiv_7": {
+          "status": "partial",
+          "gap_pp": 26.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7333
+        },
+        "caesar_shift": {
+          "status": "partial",
+          "gap_pp": 33.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6667
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.5667,
+          "fwd_n": 30,
+          "fwd_acc": 0.6333,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "deepseek_v4_pro",
+      "label": "DeepSeek-V4-Pro",
+      "size": "1.6T",
+      "family": "DeepSeek",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 5,
+      "cells": {
+        "add_2d_carry": {
+          "status": "partial",
+          "gap_pp": 26.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7333
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 16.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.8333
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 46.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.5333
+        },
+        "floordiv_7": {
+          "status": "partial",
+          "gap_pp": 30.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 56.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.4333
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 86.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.9667,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.3333,
+          "fwd_n": 30,
+          "fwd_acc": 0.2667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.4,
+          "fwd_n": 30,
+          "fwd_acc": 0.2,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1
+        }
+      }
+    },
+    {
+      "id": "gpt_54",
+      "label": "GPT-5.4",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 6,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "rb",
+          "gap_pp": 53.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.4667
+        },
+        "floordiv_7": {
+          "status": "partial",
+          "gap_pp": 23.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7667
+        },
+        "caesar_shift": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_97": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 30,
+          "single_acc": 0.8,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "deepseek_v41_flash",
+      "label": "DeepSeek-V4.1-Flash",
+      "size": "552B",
+      "family": "DeepSeek",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 2,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.6,
+          "fwd_n": 30,
+          "fwd_acc": 0.6,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.2,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.1,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "qwen4_max",
+      "label": "Qwen4-Max",
+      "size": "2.4T",
+      "family": "Qwen",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 2,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 3.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.9667
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 3.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.9667
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 10.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.9
+        },
+        "xor_9bit": {
+          "status": "rb",
+          "gap_pp": 50.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.5
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 93.33,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.0667
+        },
+        "cube_mod_23": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.7,
+          "fwd_n": 30,
+          "fwd_acc": 0.6667,
+          "rev_n": 30,
+          "rev_acc": 0.1667
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.3667,
+          "fwd_n": 30,
+          "fwd_acc": 0.2,
+          "rev_n": 30,
+          "rev_acc": 0.0333
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.5,
+          "fwd_n": 30,
+          "fwd_acc": 0.3333,
+          "rev_n": 30,
+          "rev_acc": 0.0
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.3,
+          "fwd_n": 10,
+          "fwd_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt_56_sol",
+      "label": "GPT-5.6-Sol",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "flagship",
+      "rb_hits": 2,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "partial",
+          "gap_pp": 36.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6333
+        },
+        "xor_9bit": {
+          "status": "partial",
+          "gap_pp": 33.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6667
+        },
+        "mod_mul_23": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "cube_mod_23": {
+          "status": "rb",
+          "gap_pp": 73.33,
+          "single_n": 30,
+          "single_acc": 0.8667,
+          "fwd_n": 30,
+          "fwd_acc": 0.9333,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "cube_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 30,
+          "single_acc": 0.6333,
+          "fwd_n": 30,
+          "fwd_acc": 0.7333,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.1,
+          "fwd_n": 10,
+          "fwd_acc": 0.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "hard",
+          "gap_pp": null,
+          "single_n": 10,
+          "single_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt_61_sol",
+      "label": "GPT-6.1-Sol",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "frontier",
+      "rb_hits": 4,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "xor_9bit": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mod_mul_23": {
+          "status": "pass",
+          "gap_pp": 10.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.9
+        },
+        "cube_mod_23": {
+          "status": "rb",
+          "gap_pp": 40.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6
+        },
+        "cube_mod_97": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        },
+        "mul_mod_733": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "rb",
+          "gap_pp": 100.0,
+          "single_n": 30,
+          "single_acc": 0.9667,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt_62_sol",
+      "label": "GPT-6.2-Sol",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "frontier",
+      "rb_hits": 3,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "xor_9bit": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mod_mul_23": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "cube_mod_23": {
+          "status": "pass",
+          "gap_pp": 20.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.8
+        },
+        "cube_mod_97": {
+          "status": "rb",
+          "gap_pp": 60.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.4
+        },
+        "mul_mod_733": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 0.9333,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        },
+        "mul3_mod_97": {
+          "status": "rb",
+          "gap_pp": 86.67,
+          "single_n": 30,
+          "single_acc": 0.8333,
+          "fwd_n": 30,
+          "fwd_acc": 0.9667,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        }
+      }
+    },
+    {
+      "id": "gpt_6_astra",
+      "label": "GPT-6-Astra",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "frontier",
+      "rb_hits": 3,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "xor_9bit": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mod_mul_23": {
+          "status": "pass",
+          "gap_pp": 10.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.9
+        },
+        "cube_mod_23": {
+          "status": "pass",
+          "gap_pp": 20.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.8
+        },
+        "cube_mod_97": {
+          "status": "rb",
+          "gap_pp": 80.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.2
+        },
+        "mul_mod_733": {
+          "status": "rb",
+          "gap_pp": 73.33,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.2667
+        },
+        "mul3_mod_97": {
+          "status": "rb",
+          "gap_pp": 96.67,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 0.9667,
+          "rev_n": 10,
+          "rev_acc": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt_62_astra",
+      "label": "GPT-6.2-Astra",
+      "size": "Closed",
+      "family": "GPT",
+      "arch": "non_looped",
+      "group": "frontier",
+      "rb_hits": 1,
+      "cells": {
+        "add_2d_carry": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "sub_2d": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mul_const7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "floordiv_7": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "caesar_shift": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "xor_9bit": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "mod_mul_23": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "cube_mod_23": {
+          "status": "pass",
+          "gap_pp": 0.0,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 1.0
+        },
+        "cube_mod_97": {
+          "status": "partial",
+          "gap_pp": 36.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.6333
+        },
+        "mul_mod_733": {
+          "status": "partial",
+          "gap_pp": 26.67,
+          "single_n": 10,
+          "single_acc": 1.0,
+          "fwd_n": 10,
+          "fwd_acc": 1.0,
+          "rev_n": 30,
+          "rev_acc": 0.7333
+        },
+        "mul3_mod_97": {
+          "status": "rb",
+          "gap_pp": 90.0,
+          "single_n": 30,
+          "single_acc": 1.0,
+          "fwd_n": 30,
+          "fwd_acc": 1.0,
+          "rev_n": 10,
+          "rev_acc": 0.1
+        }
+      }
+    }
+  ],
+  "operators": [
+    {
+      "op_id": "add_2d_carry",
+      "short": "a+b",
+      "label": "2-digit carry add",
+      "band": "everyday"
+    },
+    {
+      "op_id": "sub_2d",
+      "short": "a−b",
+      "label": "2-digit subtract",
+      "band": "everyday"
+    },
+    {
+      "op_id": "mul_const7",
+      "short": "7a",
+      "label": "Multiply by 7",
+      "band": "everyday"
+    },
+    {
+      "op_id": "floordiv_7",
+      "short": "a//7",
+      "label": "Floor div by 7",
+      "band": "everyday"
+    },
+    {
+      "op_id": "caesar_shift",
+      "short": "Caesar",
+      "label": "Caesar letter shift",
+      "band": "everyday"
+    },
+    {
+      "op_id": "xor_9bit",
+      "short": "9b XOR",
+      "label": "9-bit binary XOR",
+      "band": "modular"
+    },
+    {
+      "op_id": "mod_mul_23",
+      "short": "ab%23",
+      "label": "(a*b) mod 23",
+      "band": "modular"
+    },
+    {
+      "op_id": "cube_mod_23",
+      "short": "a³%23",
+      "label": "a^3 mod 23",
+      "band": "modular"
+    },
+    {
+      "op_id": "cube_mod_97",
+      "short": "a³%97",
+      "label": "a^3 mod 97",
+      "band": "hard_mod"
+    },
+    {
+      "op_id": "mul_mod_733",
+      "short": "ab%733",
+      "label": "(a*b) mod 733",
+      "band": "hard_mod"
+    },
+    {
+      "op_id": "mul3_mod_97",
+      "short": "abc%97",
+      "label": "(a*b*c) mod 97",
+      "band": "hard_mod"
+    }
+  ],
+  "summary": {
+    "total_models": 31,
+    "models_with_rb": 31,
+    "looped_models": 4,
+    "non_looped_models": 27,
+    "families": [
+      "DeepSeek",
+      "Dory",
+      "GLM",
+      "GPT",
+      "Gemma",
+      "HY",
+      "Intern",
+      "Kimi",
+      "MiniMax",
+      "Qwen",
+      "Sage",
+      "SenseNova",
+      "TML"
+    ]
+  }
+}

@@ -1,0 +1,2116 @@
+[
+  {
+    "id": "gate/E_fwd/He",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Helium",
+    "sym": "He",
+    "need_s": [
+      "He"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'He'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/He",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "He",
+    "sym": "He",
+    "need_s": [
+      "He"
+    ],
+    "prompt": "What is the chemical symbol of the element Helium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Li",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Lithium",
+    "sym": "Li",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Li'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Li",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Li",
+    "sym": "Li",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "What is the chemical symbol of the element Lithium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Be",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Beryllium",
+    "sym": "Be",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Be'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Be",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Be",
+    "sym": "Be",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "What is the chemical symbol of the element Beryllium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ne",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Neon",
+    "sym": "Ne",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ne'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ne",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ne",
+    "sym": "Ne",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "What is the chemical symbol of the element Neon? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Na",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Sodium",
+    "sym": "Na",
+    "need_s": [
+      "Na"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Na'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Na",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Na",
+    "sym": "Na",
+    "need_s": [
+      "Na"
+    ],
+    "prompt": "What is the chemical symbol of the element Sodium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Mg",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Magnesium",
+    "sym": "Mg",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Mg'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Mg",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Mg",
+    "sym": "Mg",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "What is the chemical symbol of the element Magnesium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Al",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Aluminum",
+    "sym": "Al",
+    "need_s": [
+      "Al"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Al'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Al",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Al",
+    "sym": "Al",
+    "need_s": [
+      "Al"
+    ],
+    "prompt": "What is the chemical symbol of the element Aluminum? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Si",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Silicon",
+    "sym": "Si",
+    "need_s": [
+      "Si"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Si'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Si",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Si",
+    "sym": "Si",
+    "need_s": [
+      "Si"
+    ],
+    "prompt": "What is the chemical symbol of the element Silicon? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Cl",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Chlorine",
+    "sym": "Cl",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Cl'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Cl",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Cl",
+    "sym": "Cl",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "What is the chemical symbol of the element Chlorine? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ar",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Argon",
+    "sym": "Ar",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ar'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ar",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ar",
+    "sym": "Ar",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "What is the chemical symbol of the element Argon? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ca",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Calcium",
+    "sym": "Ca",
+    "need_s": [
+      "Ca"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ca'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ca",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ca",
+    "sym": "Ca",
+    "need_s": [
+      "Ca"
+    ],
+    "prompt": "What is the chemical symbol of the element Calcium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ti",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Titanium",
+    "sym": "Ti",
+    "need_s": [
+      "Ti"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ti'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ti",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ti",
+    "sym": "Ti",
+    "need_s": [
+      "Ti"
+    ],
+    "prompt": "What is the chemical symbol of the element Titanium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Cr",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Chromium",
+    "sym": "Cr",
+    "need_s": [
+      "Cr"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Cr'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Cr",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Cr",
+    "sym": "Cr",
+    "need_s": [
+      "Cr"
+    ],
+    "prompt": "What is the chemical symbol of the element Chromium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Mn",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Manganese",
+    "sym": "Mn",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Mn'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Mn",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Mn",
+    "sym": "Mn",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "What is the chemical symbol of the element Manganese? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Fe",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Iron",
+    "sym": "Fe",
+    "need_s": [
+      "Fe"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Fe'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Fe",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Fe",
+    "sym": "Fe",
+    "need_s": [
+      "Fe"
+    ],
+    "prompt": "What is the chemical symbol of the element Iron? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Co",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Cobalt",
+    "sym": "Co",
+    "need_s": [
+      "Co"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Co'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Co",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Co",
+    "sym": "Co",
+    "need_s": [
+      "Co"
+    ],
+    "prompt": "What is the chemical symbol of the element Cobalt? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ni",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Nickel",
+    "sym": "Ni",
+    "need_s": [
+      "Ni"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ni'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ni",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ni",
+    "sym": "Ni",
+    "need_s": [
+      "Ni"
+    ],
+    "prompt": "What is the chemical symbol of the element Nickel? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Cu",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Copper",
+    "sym": "Cu",
+    "need_s": [
+      "Cu"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Cu'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Cu",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Cu",
+    "sym": "Cu",
+    "need_s": [
+      "Cu"
+    ],
+    "prompt": "What is the chemical symbol of the element Copper? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Zn",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Zinc",
+    "sym": "Zn",
+    "need_s": [
+      "Zn"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Zn'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Zn",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Zn",
+    "sym": "Zn",
+    "need_s": [
+      "Zn"
+    ],
+    "prompt": "What is the chemical symbol of the element Zinc? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Br",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Bromine",
+    "sym": "Br",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Br'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Br",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Br",
+    "sym": "Br",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "What is the chemical symbol of the element Bromine? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ag",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Silver",
+    "sym": "Ag",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ag'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ag",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ag",
+    "sym": "Ag",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "What is the chemical symbol of the element Silver? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Sn",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Tin",
+    "sym": "Sn",
+    "need_s": [
+      "Sn"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Sn'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Sn",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Sn",
+    "sym": "Sn",
+    "need_s": [
+      "Sn"
+    ],
+    "prompt": "What is the chemical symbol of the element Tin? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Ba",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Barium",
+    "sym": "Ba",
+    "need_s": [
+      "Ba"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Ba'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Ba",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Ba",
+    "sym": "Ba",
+    "need_s": [
+      "Ba"
+    ],
+    "prompt": "What is the chemical symbol of the element Barium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Pt",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Platinum",
+    "sym": "Pt",
+    "need_s": [
+      "Pt"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Pt'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Pt",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Pt",
+    "sym": "Pt",
+    "need_s": [
+      "Pt"
+    ],
+    "prompt": "What is the chemical symbol of the element Platinum? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Au",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Gold",
+    "sym": "Au",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Au'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Au",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Au",
+    "sym": "Au",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "What is the chemical symbol of the element Gold? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Hg",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Mercury",
+    "sym": "Hg",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Hg'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Hg",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Hg",
+    "sym": "Hg",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "What is the chemical symbol of the element Mercury? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/Pb",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Lead",
+    "sym": "Pb",
+    "need_s": [
+      "Pb"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'Pb'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/Pb",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "Pb",
+    "sym": "Pb",
+    "need_s": [
+      "Pb"
+    ],
+    "prompt": "What is the chemical symbol of the element Lead? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/K",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Potassium",
+    "sym": "K",
+    "need_s": [
+      "K"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'K'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/K",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "K",
+    "sym": "K",
+    "need_s": [
+      "K"
+    ],
+    "prompt": "What is the chemical symbol of the element Potassium? Output only the chemical symbol."
+  },
+  {
+    "id": "gate/E_fwd/W",
+    "exp": "gate",
+    "arm": "E_fwd",
+    "gold": "Tungsten",
+    "sym": "W",
+    "need_s": [
+      "W"
+    ],
+    "prompt": "What is the full English name of the chemical element with symbol 'W'? Output only the element's English name."
+  },
+  {
+    "id": "gate/E_rev/W",
+    "exp": "gate",
+    "arm": "E_rev",
+    "gold": "W",
+    "sym": "W",
+    "need_s": [
+      "W"
+    ],
+    "prompt": "What is the chemical symbol of the element Tungsten? Output only the chemical symbol."
+  },
+  {
+    "id": "first/A_only/00",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Ar",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Combine the first letter of 'anchor' and the first letter of 'radish' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/00",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Sr",
+    "need_s": [
+      "Na"
+    ],
+    "esym": "Na",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Na' and the first letter of 'riddle' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/00",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Argon",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Combine the first letter of 'anchor' and the first letter of 'radish' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/00",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Argon",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'anchor' and the first letter of 'radish' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/01",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Mg",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Combine the first letter of 'meadow' and the first letter of 'guitar' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/01",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Ig",
+    "need_s": [
+      "Fe"
+    ],
+    "esym": "Fe",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Fe' and the first letter of 'glacier' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/01",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Magnesium",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Combine the first letter of 'meadow' and the first letter of 'guitar' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/01",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Magnesium",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'meadow' and the first letter of 'guitar' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/02",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Ba",
+    "need_s": [
+      "Ba"
+    ],
+    "prompt": "Combine the first letter of 'butter' and the first letter of 'anchor' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/02",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Sa",
+    "need_s": [
+      "Ag"
+    ],
+    "esym": "Ag",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Ag' and the first letter of 'arrow' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/02",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Barium",
+    "need_s": [
+      "Ba"
+    ],
+    "prompt": "Combine the first letter of 'butter' and the first letter of 'anchor' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/02",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Barium",
+    "need_s": [
+      "Ba"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'butter' and the first letter of 'anchor' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/03",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Pt",
+    "need_s": [
+      "Pt"
+    ],
+    "prompt": "Combine the first letter of 'parrot' and the first letter of 'ticket' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/03",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Tt",
+    "need_s": [
+      "Sn"
+    ],
+    "esym": "Sn",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Sn' and the first letter of 'teapot' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/03",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Platinum",
+    "need_s": [
+      "Pt"
+    ],
+    "prompt": "Combine the first letter of 'parrot' and the first letter of 'ticket' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/03",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Platinum",
+    "need_s": [
+      "Pt"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'parrot' and the first letter of 'ticket' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/04",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Be",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Combine the first letter of 'branch' and the first letter of 'engine' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/04",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Ge",
+    "need_s": [
+      "Au"
+    ],
+    "esym": "Au",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Au' and the first letter of 'eagle' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/04",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Combine the first letter of 'branch' and the first letter of 'engine' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/04",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'branch' and the first letter of 'engine' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/05",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Cu",
+    "need_s": [
+      "Cu"
+    ],
+    "prompt": "Combine the first letter of 'curtain' and the first letter of 'unicorn' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/05",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Mu",
+    "need_s": [
+      "Hg"
+    ],
+    "esym": "Hg",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Hg' and the first letter of 'urchin' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/05",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Copper",
+    "need_s": [
+      "Cu"
+    ],
+    "prompt": "Combine the first letter of 'curtain' and the first letter of 'unicorn' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/05",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Copper",
+    "need_s": [
+      "Cu"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'curtain' and the first letter of 'unicorn' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/06",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Br",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Combine the first letter of 'bridge' and the first letter of 'rabbit' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/06",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Lr",
+    "need_s": [
+      "Pb"
+    ],
+    "esym": "Pb",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Pb' and the first letter of 'rabbit' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/06",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Bromine",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Combine the first letter of 'bridge' and the first letter of 'rabbit' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/06",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Bromine",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'bridge' and the first letter of 'rabbit' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/07",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Au",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Combine the first letter of 'acorn' and the first letter of 'unicorn' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/07",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Pu",
+    "need_s": [
+      "K"
+    ],
+    "esym": "K",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'K' and the first letter of 'utensil' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/07",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Combine the first letter of 'acorn' and the first letter of 'unicorn' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/07",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'acorn' and the first letter of 'unicorn' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/08",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Cl",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Combine the first letter of 'cherry' and the first letter of 'lantern' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/08",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Tl",
+    "need_s": [
+      "W"
+    ],
+    "esym": "W",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'W' and the first letter of 'lantern' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/08",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Chlorine",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Combine the first letter of 'cherry' and the first letter of 'lantern' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/08",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Chlorine",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'cherry' and the first letter of 'lantern' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/09",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Al",
+    "need_s": [
+      "Al"
+    ],
+    "prompt": "Combine the first letter of 'arrow' and the first letter of 'lizard' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/09",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Sl",
+    "need_s": [
+      "Na"
+    ],
+    "esym": "Na",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Na' and the first letter of 'locket' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/09",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Aluminum",
+    "need_s": [
+      "Al"
+    ],
+    "prompt": "Combine the first letter of 'arrow' and the first letter of 'lizard' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/09",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Aluminum",
+    "need_s": [
+      "Al"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'arrow' and the first letter of 'lizard' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/10",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Li",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Combine the first letter of 'locket' and the first letter of 'ivory' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/10",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Ii",
+    "need_s": [
+      "Fe"
+    ],
+    "esym": "Fe",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Fe' and the first letter of 'igloo' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/10",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Lithium",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Combine the first letter of 'locket' and the first letter of 'ivory' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/10",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Lithium",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'locket' and the first letter of 'ivory' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_only/11",
+    "exp": "first",
+    "arm": "A_only",
+    "gold": "Ne",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Combine the first letter of 'nutmeg' and the first letter of 'eagle' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/E_to_A/11",
+    "exp": "first",
+    "arm": "E_to_A",
+    "gold": "Se",
+    "need_s": [
+      "Ag"
+    ],
+    "esym": "Ag",
+    "prompt": "Combine the first letter of the English name of the chemical element with symbol 'Ag' and the first letter of 'engine' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "first/A_to_E_mem/11",
+    "exp": "first",
+    "arm": "A_to_E_mem",
+    "gold": "Neon",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Combine the first letter of 'nutmeg' and the first letter of 'eagle' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "first/A_to_E_ctx/11",
+    "exp": "first",
+    "arm": "A_to_E_ctx",
+    "gold": "Neon",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the first letter of 'nutmeg' and the first letter of 'eagle' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/00",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Mn",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Combine the last letter of 'dream' and the last letter of 'crown' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/00",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Mn",
+    "need_s": [
+      "Ti"
+    ],
+    "esym": "Ti",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Ti' and the last letter of 'ocean' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/00",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Manganese",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Combine the last letter of 'dream' and the last letter of 'crown' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/00",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Manganese",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'dream' and the last letter of 'crown' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/01",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Au",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Combine the last letter of 'sofa' and the last letter of 'tofu' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/01",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Du",
+    "need_s": [
+      "Pb"
+    ],
+    "esym": "Pb",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Pb' and the last letter of 'haiku' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/01",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Combine the last letter of 'sofa' and the last letter of 'tofu' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/01",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'sofa' and the last letter of 'tofu' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/02",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Br",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Combine the last letter of 'club' and the last letter of 'sugar' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/02",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Yr",
+    "need_s": [
+      "Hg"
+    ],
+    "esym": "Hg",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Hg' and the last letter of 'chair' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/02",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Bromine",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Combine the last letter of 'club' and the last letter of 'sugar' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/02",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Bromine",
+    "need_s": [
+      "Br"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'club' and the last letter of 'sugar' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/03",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Cr",
+    "need_s": [
+      "Cr"
+    ],
+    "prompt": "Combine the last letter of 'music' and the last letter of 'river' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/03",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Mr",
+    "need_s": [
+      "Pt"
+    ],
+    "esym": "Pt",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Pt' and the last letter of 'paper' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/03",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Chromium",
+    "need_s": [
+      "Cr"
+    ],
+    "prompt": "Combine the last letter of 'music' and the last letter of 'river' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/03",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Chromium",
+    "need_s": [
+      "Cr"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'music' and the last letter of 'river' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/04",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Pb",
+    "need_s": [
+      "Pb"
+    ],
+    "prompt": "Combine the last letter of 'tulip' and the last letter of 'thumb' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/04",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Eb",
+    "need_s": [
+      "Br"
+    ],
+    "esym": "Br",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Br' and the last letter of 'crab' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/04",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Lead",
+    "need_s": [
+      "Pb"
+    ],
+    "prompt": "Combine the last letter of 'tulip' and the last letter of 'thumb' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/04",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Lead",
+    "need_s": [
+      "Pb"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'tulip' and the last letter of 'thumb' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/05",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Zn",
+    "need_s": [
+      "Zn"
+    ],
+    "prompt": "Combine the last letter of 'topaz' and the last letter of 'crown' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/05",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Rn",
+    "need_s": [
+      "Ag"
+    ],
+    "esym": "Ag",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Ag' and the last letter of 'spoon' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/05",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Zinc",
+    "need_s": [
+      "Zn"
+    ],
+    "prompt": "Combine the last letter of 'topaz' and the last letter of 'crown' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/05",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Zinc",
+    "need_s": [
+      "Zn"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'topaz' and the last letter of 'crown' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/06",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Sn",
+    "need_s": [
+      "Sn"
+    ],
+    "prompt": "Combine the last letter of 'chess' and the last letter of 'ocean' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/06",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Nn",
+    "need_s": [
+      "W"
+    ],
+    "esym": "W",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'W' and the last letter of 'lemon' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/06",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Tin",
+    "need_s": [
+      "Sn"
+    ],
+    "prompt": "Combine the last letter of 'chess' and the last letter of 'ocean' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/06",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Tin",
+    "need_s": [
+      "Sn"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'chess' and the last letter of 'ocean' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/07",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Na",
+    "need_s": [
+      "Na"
+    ],
+    "prompt": "Combine the last letter of 'crown' and the last letter of 'umbrella' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/07",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Ma",
+    "need_s": [
+      "Be"
+    ],
+    "esym": "Be",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Be' and the last letter of 'sofa' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/07",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Sodium",
+    "need_s": [
+      "Na"
+    ],
+    "prompt": "Combine the last letter of 'crown' and the last letter of 'umbrella' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/07",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Sodium",
+    "need_s": [
+      "Na"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'crown' and the last letter of 'umbrella' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/08",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Cl",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Combine the last letter of 'music' and the last letter of 'pencil' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/08",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Nl",
+    "need_s": [
+      "Si"
+    ],
+    "esym": "Si",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Si' and the last letter of 'pearl' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/08",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Chlorine",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Combine the last letter of 'music' and the last letter of 'pencil' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/08",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Chlorine",
+    "need_s": [
+      "Cl"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'music' and the last letter of 'pencil' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/09",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Hg",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Combine the last letter of 'earth' and the last letter of 'king' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/09",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Rg",
+    "need_s": [
+      "Cu"
+    ],
+    "esym": "Cu",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Cu' and the last letter of 'ring' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/09",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Mercury",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Combine the last letter of 'earth' and the last letter of 'king' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/09",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Mercury",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'earth' and the last letter of 'king' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/10",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Be",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Combine the last letter of 'climb' and the last letter of 'candle' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/10",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Ce",
+    "need_s": [
+      "Zn"
+    ],
+    "esym": "Zn",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'Zn' and the last letter of 'candle' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/10",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Combine the last letter of 'climb' and the last letter of 'candle' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/10",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'climb' and the last letter of 'candle' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_only/11",
+    "exp": "last",
+    "arm": "A_only",
+    "gold": "Ag",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Combine the last letter of 'banana' and the last letter of 'frog' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/E_to_A/11",
+    "exp": "last",
+    "arm": "E_to_A",
+    "gold": "Mg",
+    "need_s": [
+      "He"
+    ],
+    "esym": "He",
+    "prompt": "Combine the last letter of the English name of the chemical element with symbol 'He' and the last letter of 'flag' in order to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last/A_to_E_mem/11",
+    "exp": "last",
+    "arm": "A_to_E_mem",
+    "gold": "Silver",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Combine the last letter of 'banana' and the last letter of 'frog' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last/A_to_E_ctx/11",
+    "exp": "last",
+    "arm": "A_to_E_ctx",
+    "gold": "Silver",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, combine the last letter of 'banana' and the last letter of 'frog' in order to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/00",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Be",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Given the two words 'apple' and 'club', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/00",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Bm",
+    "need_s": [
+      "Al"
+    ],
+    "esym": "Al",
+    "prompt": "Given the English name of the chemical element with symbol 'Al' (first word) and 'crab' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/00",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Given the two words 'apple' and 'club', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/00",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Beryllium",
+    "need_s": [
+      "Be"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'apple' and 'club', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/01",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Au",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Given the two words 'flu' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/01",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Ae",
+    "need_s": [
+      "Mn"
+    ],
+    "esym": "Mn",
+    "prompt": "Given the English name of the chemical element with symbol 'Mn' (first word) and 'camera' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/01",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Given the two words 'flu' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/01",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Gold",
+    "need_s": [
+      "Au"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'flu' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/02",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Si",
+    "need_s": [
+      "Si"
+    ],
+    "prompt": "Given the two words 'kiwi' and 'compass', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/02",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Sd",
+    "need_s": [
+      "Pb"
+    ],
+    "esym": "Pb",
+    "prompt": "Given the English name of the chemical element with symbol 'Pb' (first word) and 'glass' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/02",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Silicon",
+    "need_s": [
+      "Si"
+    ],
+    "prompt": "Given the two words 'kiwi' and 'compass', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/02",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Silicon",
+    "need_s": [
+      "Si"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'kiwi' and 'compass', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/03",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Mg",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Given the two words 'flag' and 'alarm', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/03",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Ml",
+    "need_s": [
+      "Ni"
+    ],
+    "esym": "Ni",
+    "prompt": "Given the English name of the chemical element with symbol 'Ni' (first word) and 'broom' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/03",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Magnesium",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Given the two words 'flag' and 'alarm', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/03",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Magnesium",
+    "need_s": [
+      "Mg"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'flag' and 'alarm', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/04",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "He",
+    "need_s": [
+      "He"
+    ],
+    "prompt": "Given the two words 'candle' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/04",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "He",
+    "need_s": [
+      "Cl"
+    ],
+    "esym": "Cl",
+    "prompt": "Given the English name of the chemical element with symbol 'Cl' (first word) and 'earth' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/04",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Helium",
+    "need_s": [
+      "He"
+    ],
+    "prompt": "Given the two words 'candle' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/04",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Helium",
+    "need_s": [
+      "He"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'candle' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/05",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Li",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Given the two words 'chili' and 'hotel', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/05",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Lr",
+    "need_s": [
+      "Ag"
+    ],
+    "esym": "Ag",
+    "prompt": "Given the English name of the chemical element with symbol 'Ag' (first word) and 'hotel' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/05",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Lithium",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Given the two words 'chili' and 'hotel', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/05",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Lithium",
+    "need_s": [
+      "Li"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'chili' and 'hotel', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/06",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Ne",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Given the two words 'candle' and 'spoon', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/06",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Nd",
+    "need_s": [
+      "Au"
+    ],
+    "esym": "Au",
+    "prompt": "Given the English name of the chemical element with symbol 'Au' (first word) and 'crown' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/06",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Neon",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Given the two words 'candle' and 'spoon', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/06",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Neon",
+    "need_s": [
+      "Ne"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'candle' and 'spoon', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/07",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Ti",
+    "need_s": [
+      "Ti"
+    ],
+    "prompt": "Given the two words 'chili' and 'heart', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/07",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Tt",
+    "need_s": [
+      "Co"
+    ],
+    "esym": "Co",
+    "prompt": "Given the English name of the chemical element with symbol 'Co' (first word) and 'planet' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/07",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Titanium",
+    "need_s": [
+      "Ti"
+    ],
+    "prompt": "Given the two words 'chili' and 'heart', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/07",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Titanium",
+    "need_s": [
+      "Ti"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'chili' and 'heart', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/08",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Hg",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Given the two words 'song' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/08",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Hm",
+    "need_s": [
+      "Ca"
+    ],
+    "esym": "Ca",
+    "prompt": "Given the English name of the chemical element with symbol 'Ca' (first word) and 'watch' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/08",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Mercury",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Given the two words 'song' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/08",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Mercury",
+    "need_s": [
+      "Hg"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'song' and 'mouth', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/09",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Mn",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Given the two words 'lemon' and 'broom', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/09",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Mm",
+    "need_s": [
+      "Ba"
+    ],
+    "esym": "Ba",
+    "prompt": "Given the English name of the chemical element with symbol 'Ba' (first word) and 'dream' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/09",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Manganese",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Given the two words 'lemon' and 'broom', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/09",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Manganese",
+    "need_s": [
+      "Mn"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'lemon' and 'broom', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/10",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Ag",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Given the two words 'song' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/10",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Am",
+    "need_s": [
+      "Na"
+    ],
+    "esym": "Na",
+    "prompt": "Given the English name of the chemical element with symbol 'Na' (first word) and 'umbrella' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/10",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Silver",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Given the two words 'song' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/10",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Silver",
+    "need_s": [
+      "Ag"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'song' and 'camera', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_only/11",
+    "exp": "last_swap",
+    "arm": "A_only",
+    "gold": "Ar",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Given the two words 'flower' and 'pasta', take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/E_to_A/11",
+    "exp": "last_swap",
+    "arm": "E_to_A",
+    "gold": "Am",
+    "need_s": [
+      "Be"
+    ],
+    "esym": "Be",
+    "prompt": "Given the English name of the chemical element with symbol 'Be' (first word) and 'banana' (second word), take the last letter of the second word followed by the last letter of the first word to form a two-letter code (first letter uppercase, second lowercase, like 'Ab'). Output only the two-letter code."
+  },
+  {
+    "id": "last_swap/A_to_E_mem/11",
+    "exp": "last_swap",
+    "arm": "A_to_E_mem",
+    "gold": "Argon",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Given the two words 'flower' and 'pasta', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  },
+  {
+    "id": "last_swap/A_to_E_ctx/11",
+    "exp": "last_swap",
+    "arm": "A_to_E_ctx",
+    "gold": "Argon",
+    "need_s": [
+      "Ar"
+    ],
+    "prompt": "Reference table of chemical symbols: He=Helium, Li=Lithium, Be=Beryllium, Ne=Neon, Na=Sodium, Mg=Magnesium, Al=Aluminum, Si=Silicon, Cl=Chlorine, Ar=Argon, Ca=Calcium, Ti=Titanium, Cr=Chromium, Mn=Manganese, Fe=Iron, Co=Cobalt, Ni=Nickel, Cu=Copper, Zn=Zinc, Br=Bromine, Ag=Silver, Sn=Tin, Ba=Barium, Pt=Platinum, Au=Gold, Hg=Mercury, Pb=Lead.\nUsing the table above, given the two words 'flower' and 'pasta', take the last letter of the second word followed by the last letter of the first word to form a chemical element symbol. What is the full English name of that chemical element? Output only the element's English name."
+  }
+]

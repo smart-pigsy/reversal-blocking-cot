@@ -1,0 +1,64 @@
+[
+  {
+    "gold": 54,
+    "states": [
+      1,
+      17,
+      14,
+      26,
+      3,
+      54
+    ],
+    "op_names": [
+      "list_index",
+      "mod_add_m23",
+      "cond_select",
+      "mod_mul_m23",
+      "lookup_dict"
+    ],
+    "op_tiers": [
+      "E",
+      "A",
+      "E",
+      "T",
+      "E"
+    ]
+  },
+  {
+    "p": 4,
+    "Raw": true,
+    "answer": "54",
+    "thought": "index(v0) = 17\ns1 = 17\n(s1 + 20) % 23 = 37 % 23 = 14\ns2 = 14\n26 if s2 % 2 == 0 else 35 = 26\ns3 = 26\ns3 * 24 = 624\n624 % 23: 23*27 = 621, remainder 3\ns4 = 3\nlookup(s4) = 54\ns5 = 54\n"
+  },
+  {
+    "p": 4,
+    "Raw": true,
+    "answer": "54",
+    "thought": "s2 = 14\ns3 * 20 = 520\ns3 * 4 = 104\n520 + 104 = 624\n624 - 460 = 164\n164 - 161 = 3\ns4 = 3\n"
+  },
+  {
+    "p": 4,
+    "Raw": true,
+    "answer": "54",
+    "thought": "s1 = 17\ns3 * 20 = 520\ns3 * 4 = 104\n520 + 104 = 624\n624 - 460 = 164\n164 - 161 = 3\ns4 = 3\n",
+    "slots": [
+      {
+        "action": "VAL",
+        "raw_value": "17",
+        "step": 1,
+        "value": 17,
+        "value_finish": "length"
+      },
+      {
+        "action": "WORK",
+        "admitted_work": "s3 * 20 = 520\ns3 * 4 = 104\n520 + 104 = 624\n624 - 460 = 164\n164 - 161 = 3\n",
+        "raw_value": "3",
+        "raw_work": "s2 = 14\ns3 * 20 = 520\ns3 * 4 = 104\n520 + 104 = 624\n624 - 460 = 164\n164 - 161 = 3\n",
+        "step": 4,
+        "value": 3,
+        "value_finish": "length",
+        "work_finish": "stop"
+      }
+    ]
+  }
+]

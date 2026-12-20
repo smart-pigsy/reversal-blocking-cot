@@ -1,0 +1,54 @@
+{
+  "False": [
+    {
+      "n": 48,
+      "minimal": 41,
+      "anti": 12,
+      "probability": 3.725290298461914e-09,
+      "rewrites": 0,
+      "correct_s2": 0
+    },
+    {
+      "n": 48,
+      "minimal": 41,
+      "anti": 10,
+      "probability": 9.313225746154785e-10,
+      "rewrites": 0,
+      "correct_s2": 0
+    },
+    {
+      "n": 48,
+      "minimal": 40,
+      "anti": 13,
+      "probability": 1.1175870895385742e-07,
+      "rewrites": 0,
+      "correct_s2": 0
+    }
+  ],
+  "True": [
+    {
+      "n": 24,
+      "minimal": 20,
+      "anti": 19,
+      "probability": 1.0,
+      "rewrites": 24,
+      "correct_s2": 18
+    },
+    {
+      "n": 24,
+      "minimal": 19,
+      "anti": 17,
+      "probability": 0.625,
+      "rewrites": 24,
+      "correct_s2": 19
+    },
+    {
+      "n": 24,
+      "minimal": 22,
+      "anti": 19,
+      "probability": 0.25,
+      "rewrites": 24,
+      "correct_s2": 22
+    }
+  ]
+}

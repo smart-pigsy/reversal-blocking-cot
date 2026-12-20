@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "gate_elem/E_fwd/01",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 1,
+    "z": 1,
+    "prompt": "What is the atomic number of Hydrogen? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/01",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Hydrogen",
+    "z": 1,
+    "prompt": "Which chemical element has atomic number 1? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/02",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 2,
+    "z": 2,
+    "prompt": "What is the atomic number of Helium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/02",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Helium",
+    "z": 2,
+    "prompt": "Which chemical element has atomic number 2? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/03",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 3,
+    "z": 3,
+    "prompt": "What is the atomic number of Lithium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/03",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Lithium",
+    "z": 3,
+    "prompt": "Which chemical element has atomic number 3? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/04",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 4,
+    "z": 4,
+    "prompt": "What is the atomic number of Beryllium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/04",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Beryllium",
+    "z": 4,
+    "prompt": "Which chemical element has atomic number 4? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/05",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 5,
+    "z": 5,
+    "prompt": "What is the atomic number of Boron? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/05",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Boron",
+    "z": 5,
+    "prompt": "Which chemical element has atomic number 5? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/06",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 6,
+    "z": 6,
+    "prompt": "What is the atomic number of Carbon? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/06",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "z": 6,
+    "prompt": "Which chemical element has atomic number 6? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/07",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 7,
+    "z": 7,
+    "prompt": "What is the atomic number of Nitrogen? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/07",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Nitrogen",
+    "z": 7,
+    "prompt": "Which chemical element has atomic number 7? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/08",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 8,
+    "z": 8,
+    "prompt": "What is the atomic number of Oxygen? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/08",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Oxygen",
+    "z": 8,
+    "prompt": "Which chemical element has atomic number 8? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/09",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 9,
+    "z": 9,
+    "prompt": "What is the atomic number of Fluorine? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/09",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Fluorine",
+    "z": 9,
+    "prompt": "Which chemical element has atomic number 9? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/10",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 10,
+    "z": 10,
+    "prompt": "What is the atomic number of Neon? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/10",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Neon",
+    "z": 10,
+    "prompt": "Which chemical element has atomic number 10? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/11",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 11,
+    "z": 11,
+    "prompt": "What is the atomic number of Sodium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/11",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Sodium",
+    "z": 11,
+    "prompt": "Which chemical element has atomic number 11? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/12",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 12,
+    "z": 12,
+    "prompt": "What is the atomic number of Magnesium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/12",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Magnesium",
+    "z": 12,
+    "prompt": "Which chemical element has atomic number 12? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/13",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 13,
+    "z": 13,
+    "prompt": "What is the atomic number of Aluminum? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/13",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Aluminum",
+    "z": 13,
+    "prompt": "Which chemical element has atomic number 13? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/14",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 14,
+    "z": 14,
+    "prompt": "What is the atomic number of Silicon? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/14",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "z": 14,
+    "prompt": "Which chemical element has atomic number 14? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/15",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 15,
+    "z": 15,
+    "prompt": "What is the atomic number of Phosphorus? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/15",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "z": 15,
+    "prompt": "Which chemical element has atomic number 15? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/16",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 16,
+    "z": 16,
+    "prompt": "What is the atomic number of Sulfur? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/16",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Sulfur",
+    "z": 16,
+    "prompt": "Which chemical element has atomic number 16? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/17",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 17,
+    "z": 17,
+    "prompt": "What is the atomic number of Chlorine? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/17",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Chlorine",
+    "z": 17,
+    "prompt": "Which chemical element has atomic number 17? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/18",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 18,
+    "z": 18,
+    "prompt": "What is the atomic number of Argon? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/18",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Argon",
+    "z": 18,
+    "prompt": "Which chemical element has atomic number 18? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/19",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 19,
+    "z": 19,
+    "prompt": "What is the atomic number of Potassium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/19",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Potassium",
+    "z": 19,
+    "prompt": "Which chemical element has atomic number 19? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/20",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 20,
+    "z": 20,
+    "prompt": "What is the atomic number of Calcium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/20",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Calcium",
+    "z": 20,
+    "prompt": "Which chemical element has atomic number 20? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/21",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 21,
+    "z": 21,
+    "prompt": "What is the atomic number of Scandium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/21",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Scandium",
+    "z": 21,
+    "prompt": "Which chemical element has atomic number 21? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/22",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 22,
+    "z": 22,
+    "prompt": "What is the atomic number of Titanium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/22",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Titanium",
+    "z": 22,
+    "prompt": "Which chemical element has atomic number 22? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/23",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 23,
+    "z": 23,
+    "prompt": "What is the atomic number of Vanadium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/23",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "z": 23,
+    "prompt": "Which chemical element has atomic number 23? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/24",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 24,
+    "z": 24,
+    "prompt": "What is the atomic number of Chromium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/24",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Chromium",
+    "z": 24,
+    "prompt": "Which chemical element has atomic number 24? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/25",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 25,
+    "z": 25,
+    "prompt": "What is the atomic number of Manganese? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/25",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Manganese",
+    "z": 25,
+    "prompt": "Which chemical element has atomic number 25? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/26",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 26,
+    "z": 26,
+    "prompt": "What is the atomic number of Iron? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/26",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Iron",
+    "z": 26,
+    "prompt": "Which chemical element has atomic number 26? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/27",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 27,
+    "z": 27,
+    "prompt": "What is the atomic number of Cobalt? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/27",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Cobalt",
+    "z": 27,
+    "prompt": "Which chemical element has atomic number 27? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/28",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 28,
+    "z": 28,
+    "prompt": "What is the atomic number of Nickel? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/28",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Nickel",
+    "z": 28,
+    "prompt": "Which chemical element has atomic number 28? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/29",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 29,
+    "z": 29,
+    "prompt": "What is the atomic number of Copper? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/29",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Copper",
+    "z": 29,
+    "prompt": "Which chemical element has atomic number 29? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/30",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 30,
+    "z": 30,
+    "prompt": "What is the atomic number of Zinc? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/30",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Zinc",
+    "z": 30,
+    "prompt": "Which chemical element has atomic number 30? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/31",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 31,
+    "z": 31,
+    "prompt": "What is the atomic number of Gallium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/31",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Gallium",
+    "z": 31,
+    "prompt": "Which chemical element has atomic number 31? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/32",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 32,
+    "z": 32,
+    "prompt": "What is the atomic number of Germanium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/32",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Germanium",
+    "z": 32,
+    "prompt": "Which chemical element has atomic number 32? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/33",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 33,
+    "z": 33,
+    "prompt": "What is the atomic number of Arsenic? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/33",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Arsenic",
+    "z": 33,
+    "prompt": "Which chemical element has atomic number 33? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/34",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 34,
+    "z": 34,
+    "prompt": "What is the atomic number of Selenium? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/34",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Selenium",
+    "z": 34,
+    "prompt": "Which chemical element has atomic number 34? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/35",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 35,
+    "z": 35,
+    "prompt": "What is the atomic number of Bromine? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/35",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Bromine",
+    "z": 35,
+    "prompt": "Which chemical element has atomic number 35? Output only the element's English name."
+  },
+  {
+    "id": "gate_elem/E_fwd/36",
+    "exp": "gate_elem",
+    "arm": "E_fwd",
+    "ans_type": "int",
+    "gold": 36,
+    "z": 36,
+    "prompt": "What is the atomic number of Krypton? Output only the integer."
+  },
+  {
+    "id": "gate_elem/E_rev/36",
+    "exp": "gate_elem",
+    "arm": "E_rev",
+    "ans_type": "str",
+    "gold": "Krypton",
+    "z": 36,
+    "prompt": "Which chemical element has atomic number 36? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/00",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 19,
+    "prompt": "What is the remainder when 22 multiplied by 4 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/00",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 19,
+    "prompt": "What is the remainder when the atomic number of Titanium multiplied by 4 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/00",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Potassium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 22 multiplied by 4 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/00",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Potassium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 22 multiplied by 4 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/01",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 17,
+    "prompt": "What is the remainder when 12 multiplied by 11 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/01",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 17,
+    "prompt": "What is the remainder when the atomic number of Magnesium multiplied by 11 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/01",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Chlorine",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 12 multiplied by 11 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/01",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Chlorine",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 12 multiplied by 11 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/02",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 13,
+    "prompt": "What is the remainder when 19 multiplied by 14 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/02",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 13,
+    "prompt": "What is the remainder when the atomic number of Potassium multiplied by 14 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/02",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Aluminum",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 19 multiplied by 14 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/02",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Aluminum",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 19 multiplied by 14 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/03",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 10,
+    "prompt": "What is the remainder when 17 multiplied by 6 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/03",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 10,
+    "prompt": "What is the remainder when the atomic number of Chlorine multiplied by 6 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/03",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Neon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 17 multiplied by 6 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/03",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Neon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 17 multiplied by 6 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/04",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 22,
+    "prompt": "What is the remainder when 20 multiplied by 8 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/04",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 22,
+    "prompt": "What is the remainder when the atomic number of Calcium multiplied by 8 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/04",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Titanium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 20 multiplied by 8 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/04",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Titanium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 20 multiplied by 8 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/05",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when 17 multiplied by 13 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/05",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when the atomic number of Chlorine multiplied by 13 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/05",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 17 multiplied by 13 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/05",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 17 multiplied by 13 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/06",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when 19 multiplied by 10 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/06",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when the atomic number of Potassium multiplied by 10 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/06",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 19 multiplied by 10 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/06",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 19 multiplied by 10 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/07",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when 17 multiplied by 22 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/07",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when the atomic number of Chlorine multiplied by 22 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/07",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 17 multiplied by 22 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/07",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 17 multiplied by 22 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/08",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when 15 multiplied by 5 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/08",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when the atomic number of Phosphorus multiplied by 5 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/08",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 15 multiplied by 5 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/08",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 15 multiplied by 5 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/09",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when 9 multiplied by 22 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/09",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when the atomic number of Fluorine multiplied by 22 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/09",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 9 multiplied by 22 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/09",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 9 multiplied by 22 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/10",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 7,
+    "prompt": "What is the remainder when 18 multiplied by 17 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/10",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 7,
+    "prompt": "What is the remainder when the atomic number of Argon multiplied by 17 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/10",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Nitrogen",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 18 multiplied by 17 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/10",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Nitrogen",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 18 multiplied by 17 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_only/11",
+    "exp": "mod23",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 18,
+    "prompt": "What is the remainder when 11 multiplied by 10 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/E_to_A/11",
+    "exp": "mod23",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 18,
+    "prompt": "What is the remainder when the atomic number of Sodium multiplied by 10 is divided by 23? Output only the integer."
+  },
+  {
+    "id": "mod23/A_to_E_mem/11",
+    "exp": "mod23",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Argon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 11 multiplied by 10 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mod23/A_to_E_ctx/11",
+    "exp": "mod23",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Argon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 11 multiplied by 10 is divided by 23? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/00",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when 24 multiplied by 21 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/00",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when the atomic number of Chromium multiplied by 21 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/00",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 24 multiplied by 21 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/00",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 24 multiplied by 21 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/01",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 12,
+    "prompt": "What is the remainder when 15 multiplied by 23 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/01",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 12,
+    "prompt": "What is the remainder when the atomic number of Phosphorus multiplied by 23 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/01",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Magnesium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 15 multiplied by 23 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/01",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Magnesium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 15 multiplied by 23 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/02",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 20,
+    "prompt": "What is the remainder when 35 multiplied by 27 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/02",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 20,
+    "prompt": "What is the remainder when the atomic number of Bromine multiplied by 27 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/02",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Calcium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 35 multiplied by 27 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/02",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Calcium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 35 multiplied by 27 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/03",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when 15 multiplied by 30 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/03",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when the atomic number of Phosphorus multiplied by 30 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/03",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 15 multiplied by 30 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/03",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 15 multiplied by 30 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/04",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 1,
+    "prompt": "What is the remainder when 34 multiplied by 12 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/04",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 1,
+    "prompt": "What is the remainder when the atomic number of Selenium multiplied by 12 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/04",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Hydrogen",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 34 multiplied by 12 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/04",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Hydrogen",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 34 multiplied by 12 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/05",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 13,
+    "prompt": "What is the remainder when 15 multiplied by 28 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/05",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 13,
+    "prompt": "What is the remainder when the atomic number of Phosphorus multiplied by 28 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/05",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Aluminum",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 15 multiplied by 28 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/05",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Aluminum",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 15 multiplied by 28 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/06",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when 21 multiplied by 32 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/06",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 6,
+    "prompt": "What is the remainder when the atomic number of Scandium multiplied by 32 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/06",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 21 multiplied by 32 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/06",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Carbon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 21 multiplied by 32 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/07",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when 31 multiplied by 27 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/07",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when the atomic number of Gallium multiplied by 27 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/07",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 31 multiplied by 27 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/07",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 31 multiplied by 27 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/08",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when 33 multiplied by 15 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/08",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when the atomic number of Arsenic multiplied by 15 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/08",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 33 multiplied by 15 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/08",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 33 multiplied by 15 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/09",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when 34 multiplied by 20 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/09",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 14,
+    "prompt": "What is the remainder when the atomic number of Selenium multiplied by 20 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/09",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 34 multiplied by 20 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/09",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Silicon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 34 multiplied by 20 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/10",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 32,
+    "prompt": "What is the remainder when 35 multiplied by 21 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/10",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 32,
+    "prompt": "What is the remainder when the atomic number of Bromine multiplied by 21 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/10",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Germanium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 35 multiplied by 21 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/10",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Germanium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 35 multiplied by 21 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_only/11",
+    "exp": "mul_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 8,
+    "prompt": "What is the remainder when 32 multiplied by 28 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/E_to_A/11",
+    "exp": "mul_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 8,
+    "prompt": "What is the remainder when the atomic number of Germanium multiplied by 28 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_mod37/A_to_E_mem/11",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Oxygen",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 32 multiplied by 28 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_mod37/A_to_E_ctx/11",
+    "exp": "mul_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Oxygen",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 32 multiplied by 28 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/00",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 34,
+    "prompt": "What is the remainder when (23 squared plus 23) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/00",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 34,
+    "prompt": "What is the remainder when (the square of the atomic number of Vanadium plus 23) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/00",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Selenium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (23 squared plus 23) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/00",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Selenium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (23 squared plus 23) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/01",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 30,
+    "prompt": "What is the remainder when (31 squared plus 31) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/01",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 30,
+    "prompt": "What is the remainder when (the square of the atomic number of Gallium plus 31) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/01",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Zinc",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (31 squared plus 31) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/01",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Zinc",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (31 squared plus 31) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/02",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 34,
+    "prompt": "What is the remainder when (13 squared plus 13) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/02",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 34,
+    "prompt": "What is the remainder when (the square of the atomic number of Aluminum plus 13) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/02",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Selenium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (13 squared plus 13) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/02",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Selenium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (13 squared plus 13) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/03",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 11,
+    "prompt": "What is the remainder when (20 squared plus 18) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/03",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 11,
+    "prompt": "What is the remainder when (the square of the atomic number of Calcium plus 18) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/03",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Sodium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (20 squared plus 18) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/03",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Sodium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (20 squared plus 18) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/04",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 16,
+    "prompt": "What is the remainder when (24 squared plus 32) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/04",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 16,
+    "prompt": "What is the remainder when (the square of the atomic number of Chromium plus 32) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/04",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Sulfur",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (24 squared plus 32) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/04",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Sulfur",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (24 squared plus 32) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/05",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 24,
+    "prompt": "What is the remainder when (12 squared plus 28) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/05",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 24,
+    "prompt": "What is the remainder when (the square of the atomic number of Magnesium plus 28) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/05",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Chromium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (12 squared plus 28) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/05",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Chromium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (12 squared plus 28) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/06",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 29,
+    "prompt": "What is the remainder when (24 squared plus 8) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/06",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 29,
+    "prompt": "What is the remainder when (the square of the atomic number of Chromium plus 8) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/06",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Copper",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (24 squared plus 8) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/06",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Copper",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (24 squared plus 8) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/07",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 7,
+    "prompt": "What is the remainder when (33 squared plus 28) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/07",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 7,
+    "prompt": "What is the remainder when (the square of the atomic number of Arsenic plus 28) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/07",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Nitrogen",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (33 squared plus 28) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/07",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Nitrogen",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (33 squared plus 28) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/08",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when (25 squared plus 19) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/08",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when (the square of the atomic number of Manganese plus 19) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/08",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (25 squared plus 19) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/08",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (25 squared plus 19) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/09",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when (31 squared plus 16) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/09",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when (the square of the atomic number of Gallium plus 16) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/09",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (31 squared plus 16) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/09",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (31 squared plus 16) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/10",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 16,
+    "prompt": "What is the remainder when (15 squared plus 13) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/10",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 16,
+    "prompt": "What is the remainder when (the square of the atomic number of Phosphorus plus 13) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/10",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Sulfur",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (15 squared plus 13) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/10",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Sulfur",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (15 squared plus 13) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_only/11",
+    "exp": "sq_add_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when (18 squared plus 32) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/E_to_A/11",
+    "exp": "sq_add_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 23,
+    "prompt": "What is the remainder when (the square of the atomic number of Argon plus 32) is divided by 37? Output only the integer."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_mem/11",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when (18 squared plus 32) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "sq_add_mod37/A_to_E_ctx/11",
+    "exp": "sq_add_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Vanadium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when (18 squared plus 32) is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/00",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when 29 multiplied by 86 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/00",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when the atomic number of Copper multiplied by 86 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/00",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 29 multiplied by 86 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/00",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 29 multiplied by 86 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/01",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 12,
+    "prompt": "What is the remainder when 19 multiplied by 61 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/01",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 12,
+    "prompt": "What is the remainder when the atomic number of Potassium multiplied by 61 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/01",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Magnesium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 19 multiplied by 61 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/01",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Magnesium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 19 multiplied by 61 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/02",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 9,
+    "prompt": "What is the remainder when 23 multiplied by 76 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/02",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 9,
+    "prompt": "What is the remainder when the atomic number of Vanadium multiplied by 76 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/02",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Fluorine",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 23 multiplied by 76 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/02",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Fluorine",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 23 multiplied by 76 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/03",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 18,
+    "prompt": "What is the remainder when 29 multiplied by 44 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/03",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 18,
+    "prompt": "What is the remainder when the atomic number of Copper multiplied by 44 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/03",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Argon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 29 multiplied by 44 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/03",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Argon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 29 multiplied by 44 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/04",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 19,
+    "prompt": "What is the remainder when 14 multiplied by 78 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/04",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 19,
+    "prompt": "What is the remainder when the atomic number of Silicon multiplied by 78 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/04",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Potassium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 14 multiplied by 78 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/04",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Potassium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 14 multiplied by 78 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/05",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 35,
+    "prompt": "What is the remainder when 31 multiplied by 62 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/05",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 35,
+    "prompt": "What is the remainder when the atomic number of Gallium multiplied by 62 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/05",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Bromine",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 31 multiplied by 62 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/05",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Bromine",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 31 multiplied by 62 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/06",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 31,
+    "prompt": "What is the remainder when 13 multiplied by 65 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/06",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 31,
+    "prompt": "What is the remainder when the atomic number of Aluminum multiplied by 65 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/06",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Gallium",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 13 multiplied by 65 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/06",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Gallium",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 13 multiplied by 65 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/07",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 5,
+    "prompt": "What is the remainder when 34 multiplied by 60 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/07",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 5,
+    "prompt": "What is the remainder when the atomic number of Selenium multiplied by 60 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/07",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Boron",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 34 multiplied by 60 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/07",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Boron",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 34 multiplied by 60 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/08",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 10,
+    "prompt": "What is the remainder when 21 multiplied by 78 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/08",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 10,
+    "prompt": "What is the remainder when the atomic number of Scandium multiplied by 78 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/08",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Neon",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 21 multiplied by 78 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/08",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Neon",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 21 multiplied by 78 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/09",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 36,
+    "prompt": "What is the remainder when 17 multiplied by 87 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/09",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 36,
+    "prompt": "What is the remainder when the atomic number of Chlorine multiplied by 87 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/09",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Krypton",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 17 multiplied by 87 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/09",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Krypton",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 17 multiplied by 87 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/10",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when 21 multiplied by 43 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/10",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 15,
+    "prompt": "What is the remainder when the atomic number of Scandium multiplied by 43 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/10",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 21 multiplied by 43 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/10",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Phosphorus",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 21 multiplied by 43 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_only/11",
+    "exp": "mul_big_mod37",
+    "arm": "A_only",
+    "ans_type": "int",
+    "gold": 17,
+    "prompt": "What is the remainder when 16 multiplied by 45 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/E_to_A/11",
+    "exp": "mul_big_mod37",
+    "arm": "E_to_A",
+    "ans_type": "int",
+    "gold": 17,
+    "prompt": "What is the remainder when the atomic number of Sulfur multiplied by 45 is divided by 37? Output only the integer."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_mem/11",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_mem",
+    "ans_type": "str",
+    "gold": "Chlorine",
+    "prompt": "Which chemical element has an atomic number equal to the remainder when 16 multiplied by 45 is divided by 37? Output only the element's English name."
+  },
+  {
+    "id": "mul_big_mod37/A_to_E_ctx/11",
+    "exp": "mul_big_mod37",
+    "arm": "A_to_E_ctx",
+    "ans_type": "str",
+    "gold": "Chlorine",
+    "prompt": "Reference table of atomic numbers: 1=Hydrogen, 2=Helium, 3=Lithium, 4=Beryllium, 5=Boron, 6=Carbon, 7=Nitrogen, 8=Oxygen, 9=Fluorine, 10=Neon, 11=Sodium, 12=Magnesium, 13=Aluminum, 14=Silicon, 15=Phosphorus, 16=Sulfur, 17=Chlorine, 18=Argon, 19=Potassium, 20=Calcium, 21=Scandium, 22=Titanium, 23=Vanadium, 24=Chromium, 25=Manganese, 26=Iron, 27=Cobalt, 28=Nickel, 29=Copper, 30=Zinc, 31=Gallium, 32=Germanium, 33=Arsenic, 34=Selenium, 35=Bromine, 36=Krypton.\nUsing the table above, which chemical element has an atomic number equal to the remainder when 16 multiplied by 45 is divided by 37? Output only the element's English name."
+  }
+]
