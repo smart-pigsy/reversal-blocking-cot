@@ -1,6 +1,6 @@
 # Full Reproduction Guide
 
-This guide covers CPU figure/weight verification and full GPU reproduction for all sections (§§2–6) of **Reversal Blocking: When Must Transformers Show Their Work?**.
+This guide covers CPU figure/weight verification and full GPU reproduction for all sections (§§2–6) of **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**.
 
 ## 1. Environment setup
 

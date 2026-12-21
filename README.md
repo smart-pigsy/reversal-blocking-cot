@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Reversal Blocking:<br>When Must Transformers Show Their Work?</h1>
+<h1>Reversal Blocking:<br>Which Steps Must Stay in a Transformer's Chain of Thought?</h1>
 
 <p>
   <strong>Boxuan Jiang</strong> &nbsp;·&nbsp;
@@ -136,7 +136,7 @@ If you find this work useful, please cite:
 
 ```bibtex
 @misc{jiang2026reversalblocking,
-  title  = {Reversal Blocking: When Must Transformers Show Their Work?},
+  title  = {Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?},
   author = {Boxuan Jiang and Lingyu Li and Yingyuan Pu and Yan Teng and Xia Hu},
   year   = {2026},
   url    = {https://github.com/smart-pigsy/reversal-blocking-cot}
