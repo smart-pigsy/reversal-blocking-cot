@@ -60,7 +60,7 @@ UNARY = {
     "mul_const10": range(10, 100),
     "mul_const7": range(10, 100),
 }
-F1_KEYS = [f"A{i}" for i in range(24)]
+RETRIEVAL_KEYS = [f"A{i}" for i in range(24)]
 B_KEYS = [f"B{i}" for i in range(24)]
 PRODUCT_SUPPORT = {v * a for v in range(2, 10) for a in range(2, 10)}
 OUTPUT_SUPPORT = {
@@ -111,7 +111,7 @@ def finite_inputs(op):
 
 def random_input(op, rng):
     if op == "lookup_dict":
-        table = shuffled_table(rng, F1_KEYS, range(10, 90), 6)
+        table = shuffled_table(rng, RETRIEVAL_KEYS, range(10, 90), 6)
         return rng.choice(list(table)), {"T1": table}
     if op == "list_index":
         return rng.randrange(6), {"ARR": rng.sample(range(20, 90), 6)}
@@ -196,7 +196,7 @@ def lookup_tables(op, arm, v, params, result, rng):
         t2 = shuffled_table(rng, table.values(), range(10, 90), len(table))
         return v, table, t2, t2[table[v]]
     if arm == "L_to_op":
-        key = rng.choice(F1_KEYS)
+        key = rng.choice(RETRIEVAL_KEYS)
         values = (
             ascii_uppercase
             if op == "caesar_shift"
@@ -219,7 +219,7 @@ def lookup_tables(op, arm, v, params, result, rng):
         if not alternatives:
             raise ValueError("L_to_op lookup needs a counterfactual input")
         alternative = rng.choice(alternatives)
-        keys = rng.sample([item for item in F1_KEYS if item != key], min(5, len(pool)))
+        keys = rng.sample([item for item in RETRIEVAL_KEYS if item != key], min(5, len(pool)))
         values = [alternative, *rng.sample([value for value in pool if value != alternative], len(keys) - 1)]
         pairs = [(key, v), *zip(keys, values, strict=True)]
         rng.shuffle(pairs)

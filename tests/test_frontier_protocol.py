@@ -48,6 +48,7 @@ def test_unique_cube_inputs(row):
 def test_explicit_reasoning_counts(protocol, field):
     for count in (None, 0, 3):
         usage = {} if count is None else {field: {"reasoning_tokens": count}}
+        usage.update(input_tokens=60, output_tokens=5, total_tokens=65)
         result = frontier.score("123", False, "stop", usage, "123", protocol)
         assert result["correct"]
         assert result["reasoning_tokens"] == count
@@ -92,3 +93,47 @@ def test_original_payload_and_stream(monkeypatch):
                                stream=True, store=False, reasoning={"effort": "low"}, max_output_tokens=64)
     with pytest.raises(RuntimeError, match="Incomplete"):
         frontier.read_stream([])
+
+
+@pytest.mark.parametrize("inputs,outputs,total,hidden_ok,slack_ok", [
+    (60, 5, 65, True, True),
+    (60, 6, 66, True, True),
+    (60, 7, 67, True, False),
+    (60, 30, 100, False, False),
+    (60, 5, 66, False, True),
+    (60, 5, None, False, False),
+])
+def test_astra_token_accounting(inputs, outputs, total, hidden_ok, slack_ok):
+    usage = dict(input_tokens=inputs, output_tokens=outputs, total_tokens=total,
+                 output_tokens_details={"reasoning_tokens": 0})
+    result = frontier.score("123", False, "stop", usage, "123", "astra-original")
+    assert result["correct"] and result["w1"] and result["w3"]
+    assert result["w2"] == hidden_ok and result["w4"] == slack_ok
+    assert result["strict"] == result["is_clean_nocot"] == (hidden_ok and slack_ok)
+    bad = frontier.score("123 ...", False, "stop", usage, "123", "astra-original")
+    assert not bad["w3"] and not bad["strict"]
+
+
+def test_binary_xor_programs():
+    for arm in frontier.ARMS:
+        padded = False
+        demos, trials = frontier.matrix_arm("xor_9bit", arm, 42, 30)
+        for index, (prompt, gold) in enumerate(demos + trials):
+            result = []
+            env = {"__builtins__": dict(print=result.append, format=format, int=int, dict=dict)}
+            exec(prompt.split("\n", 1)[1], env)
+            v, a = env["v"], env["a"]
+            for bits in (v, a):
+                assert len(bits) == 9 and set(bits) <= {"0", "1"}
+                padded |= bits.startswith("0")
+            bits = format(int(v, 2) ^ int(a, 2), "09b")
+            size = 4 if index < 2 else 20
+            if arm == "fwd":
+                assert len(env["T1"]) == size and env["T1"][env["k"]] == v
+            if arm == "rev":
+                assert len(env["T2"]) == size
+                assert all(isinstance(k, str) and len(k.split("_")[1]) == 9 for k in env["T2"])
+                assert bits == env["x"] and str(result[0]) == gold
+            else:
+                assert result == [bits] and bits == gold
+        assert padded

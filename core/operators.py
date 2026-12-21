@@ -20,46 +20,46 @@ class Operator:
 
 
 ATLAS = {
-    "lookup_dict": Operator("F1", "T1[v]", "E"),
-    "list_index": Operator("F1", "ARR[v]", "E"),
-    "cond_select": Operator("F1", "a if v % 2 == 0 else b", "E"),
-    "compare_gt": Operator("F1", "int(v > t)", "E"),
-    "parity_mod2": Operator("F1", "v % 2", "E", 2),
-    "fsm_2d": Operator("F1", "TRANS[v][k]", "E"),
+    "lookup_dict": Operator("Retrieval", "T1[v]", "E"),
+    "list_index": Operator("Retrieval", "ARR[v]", "E"),
+    "cond_select": Operator("Selection", "a if v % 2 == 0 else b", "E"),
+    "compare_gt": Operator("Selection", "int(v > t)", "E"),
+    "parity_mod2": Operator("Selection", "v % 2", "E", 2),
+    "fsm_2d": Operator("Retrieval", "TRANS[v][k]", "E"),
     **{
-        f"mod_add_m{m}": Operator("F2", f"(v + a) % {m}", "BOUNDARY", m)
+        f"mod_add_m{m}": Operator("Linear", f"(v + a) % {m}", "BOUNDARY", m)
         for m in (3, 5, 7, 11, 13, 17, 23, 37)
     },
-    "add_1digit": Operator("F3", "v + a", "E", bypass=True),
-    "add_2d_nocarry": Operator("F3", "v + a", "BOUNDARY"),
-    "add_2d_carry": Operator("F3", "v + a", "A"),
-    "sub_2digit": Operator("F3", "v - a", "BOUNDARY"),
-    "mul_1digit": Operator("F3", "v * a", "BOUNDARY"),
-    "mul_const2": Operator("F3", "2 * v", "BOUNDARY"),
-    "floordiv_2": Operator("F3", "v // 2", "BOUNDARY"),
-    "mod_only_m7": Operator("F3", "v % 7", "T", 7),
-    "mod_mul_m23": Operator("F3", "(v * a) % 23", "T", 23),
-    "bitwise_xor_4b": Operator("F4", "v ^ a", "E"),
-    "bitwise_and_4b": Operator("F4", "v & a", "BOUNDARY"),
-    "list_max4": Operator("F5", "max([v, a, b, c])", "BOUNDARY"),
-    "list_med3": Operator("F5", "sorted([v, a, b])[1]", "BOUNDARY"),
-    "digit_reverse": Operator("F6", "int(str(v)[::-1])", "BOUNDARY"),
-    "count_char": Operator("F6", "S.count(v)", "BOUNDARY"),
-    "caesar_shift": Operator("F6", "ALPH[(ALPH.index(v) + k) % 26]", "BOUNDARY", 26),
+    "add_1digit": Operator("Linear", "v + a", "E", bypass=True),
+    "add_2d_nocarry": Operator("Linear", "v + a", "BOUNDARY"),
+    "add_2d_carry": Operator("Linear", "v + a", "A"),
+    "sub_2digit": Operator("Linear", "v - a", "BOUNDARY"),
+    "mul_1digit": Operator("Products", "v * a", "BOUNDARY"),
+    "mul_const2": Operator("Linear", "2 * v", "BOUNDARY"),
+    "floordiv_2": Operator("Linear", "v // 2", "BOUNDARY"),
+    "mod_only_m7": Operator("Linear", "v % 7", "T", 7),
+    "mod_mul_m23": Operator("Products", "(v * a) % 23", "T", 23),
+    "bitwise_xor_4b": Operator("Digit/bit", "v ^ a", "E"),
+    "bitwise_and_4b": Operator("Digit/bit", "v & a", "BOUNDARY"),
+    "list_max4": Operator("Selection", "max([v, a, b, c])", "BOUNDARY"),
+    "list_med3": Operator("Selection", "sorted([v, a, b])[1]", "BOUNDARY"),
+    "digit_reverse": Operator("Digit/bit", "int(str(v)[::-1])", "BOUNDARY"),
+    "count_char": Operator("Control", "S.count(v)", "BOUNDARY"),
+    "caesar_shift": Operator("Linear", "ALPH[(ALPH.index(v) + k) % 26]", "BOUNDARY", 26),
     **{
-        f"mod_add_2d_m{m}": Operator("F2", f"(v + a) % {m}", label, m)
+        f"mod_add_2d_m{m}": Operator("Linear", f"(v + a) % {m}", label, m)
         for m, label in ((5, "A"), (7, "T"), (10, "A"), (11, "T"))
     },
-    "mul_const10": Operator("F3", "10 * v", "A"),
-    "mul_const7": Operator("F3", "7 * v", "T"),
+    "mul_const10": Operator("Digit/bit", "10 * v", "A"),
+    "mul_const7": Operator("Linear", "7 * v", "T"),
 }
 # mod_add_m7 operands both lie in 0..6. The paired arm uses a four-row T2.
 ATLAS["mod_add_m7"] = Operator(
-    "F2", "(v + a) % 7", "BOUNDARY", 7, boundary="single-step Core, two-step Coda (T2 floor 25%–28.6%)"
+    "Linear", "(v + a) % 7", "BOUNDARY", 7, boundary="single-step Core, two-step Coda (T2 floor 25%–28.6%)"
 )
 OPERATORS = {
     **ATLAS,
-    "lookup_disjoint": Operator("F1", "T1[v]", "E"),
+    "lookup_disjoint": Operator("Retrieval", "T1[v]", "E"),
     "V1nm": Operator("ladder", "v + a", "E", bypass=True),
     "V4nm": Operator("ladder", "v + (a if v % 2 else b)", "E", bypass=True),
     "V6": Operator("ladder", "v + (a if v % 2 else b)", "A"),
@@ -68,7 +68,7 @@ OPERATORS = {
     "V3": Operator("ladder", "(2 * v - b) % 23", "A", 23),
     "V4": Operator("ladder", "(v + a) % 23 if v % 2 == 0 else (v + b) % 23", "A", 23),
     "V4_m7": Operator("ladder", "(v + a) % 7 if v % 2 == 0 else (v + b) % 7", "BOUNDARY", 7),
-    "mod_7_small": Operator("F2", "v % 7", "BOUNDARY", 7, boundary=ATLAS["mod_add_m7"].boundary),
+    "mod_7_small": Operator("Linear", "v % 7", "BOUNDARY", 7, boundary=ATLAS["mod_add_m7"].boundary),
 }
 assert len(ATLAS) == 36
 

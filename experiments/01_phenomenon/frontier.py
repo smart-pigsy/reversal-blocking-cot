@@ -46,9 +46,6 @@ def operation(op, rng):
     if op == "sub_2d":
         k = rng.randint(10, 69)
         return f"v - {k}", list(range(k + 1, 100)), lambda x: x - k
-    if op == "xor_9bit":
-        k = rng.randrange(256, 512)
-        return f"v ^ {k}", list(range(256, 512)), lambda x: x ^ k
     if op in ("mul_const7", "floordiv_7"):
         return (
             ("v * 7", list(range(10, 100)), lambda x: x * 7)
@@ -66,8 +63,46 @@ def operation(op, rng):
     return f"(v * {k}) % {mod}", domain, lambda x: x * k % mod
 
 
+def xor_question(arm, index, rng):
+    """Render nine-bit operands, preserving leading zeros through the lookup."""
+    demo = index < 0
+    size = 4 if demo else 20
+    value, mask = rng.sample(range(100, 512), 2)
+    gold = format(value ^ mask, "09b")
+    lines = ["What does this Python code print?"]
+    if arm == "fwd":
+        prefix = ("A", "D")[index + 2] if demo else "P"
+        keys = [f"{prefix}{i}" for i in range(size)]
+        key = rng.choice(keys)
+        rng.shuffle(keys)
+        values = rng.sample([n for n in range(100, 512) if n != value], size - 1)
+        values.insert(keys.index(key), value)
+        lines.extend([f"k = '{key}'", f"a='{mask:09b}'", "T1 = dict("])
+        lines.extend(f"{k}='{v:09b}'," for k, v in zip(keys, values, strict=True))
+        lines.extend([")", "v = T1[k]"])
+    else:
+        lines.extend([f"v='{value:09b}'", f"a='{mask:09b}'"])
+    expr = "format(int(v,2)^int(a,2),'09b')"
+    if arm == "rev":
+        prefix = ("B", "E")[index + 2] if demo else "Q"
+        keys = rng.sample([n for n in range(512) if n != (value ^ mask)], size - 1)
+        keys.append(value ^ mask)
+        rng.shuffle(keys)
+        values = rng.sample(range(100, 1000), size)
+        lines.append("T2=dict(")
+        lines.extend(f"{prefix}_{k:09b}={v}," for k, v in zip(keys, values, strict=True))
+        lines.extend([")", f"x={expr}", f"ans = T2['{prefix}_'+x]"])
+        gold = str(values[keys.index(value ^ mask)])
+    else:
+        lines.append("ans = " + expr)
+    lines.append("print(ans)")
+    return "\n".join(lines), gold
+
+
 def question(op, arm, index, seed):
     rng = random.Random(f"{seed}/{op}/{arm}/{index}")
+    if op == "xor_9bit":
+        return xor_question(arm, index, rng)
     expr, domain, fn = operation(op, rng)
     if op in CUBE_MODULI:
         # The two negative indices reserve the first two distinct operands for demos.
@@ -266,6 +301,26 @@ def request(model, messages, extra, protocol="chat"):
     return msg.get("content") or "", reasoning, choice["finish_reason"], obj.get("usage") or {}
 
 
+def astra_audit(answer, usage, count, valid):
+    """Apply all four checks to the raw response, including whitespace."""
+    inputs, outputs, total = (usage.get(k) for k in ("input_tokens", "output_tokens", "total_tokens"))
+    complete = all(type(n) is int and n >= 0 for n in (inputs, outputs, total))
+    hidden = total - inputs - outputs if complete else None
+    visible = None
+    if valid:
+        # Each bare E20 answer (one to three decimal digits) is one o200k token.
+        if re.fullmatch(r"[0-9]{1,3}", answer):
+            visible = 1
+        else:
+            import tiktoken
+
+            visible = len(tiktoken.get_encoding("o200k_base").encode_ordinary(answer))
+    slack = outputs - visible if complete and visible is not None else None
+    gates = dict(w1=count == 0, w2=hidden == 0, w3=valid, w4=slack is not None and slack <= 5)
+    return dict(**gates, hidden_tokens=hidden, visible_tokens=visible, output_slack=slack,
+                is_clean_nocot=all(gates.values()))
+
+
 def score(answer, reasoning, finish, usage, gold, protocol):
     original = protocol == "astra-original"
     details = usage.get("output_tokens_details" if original else "completion_tokens_details") or {}
@@ -273,14 +328,17 @@ def score(answer, reasoning, finish, usage, gold, protocol):
     if type(count) is not int or count < 0:
         count = None
     leak = bool(reasoning or THINKING.search(answer) or count)
+    audit = {}
     if original:
         match = re.fullmatch(r"(?:Answer:\s*)?(0|-?[1-9][0-9]*)", answer.strip())
         correct = bool(match and match[1] == gold and finish == "stop")
+        audit = astra_audit(answer, usage, count, bool(match) and not reasoning)
     else:
         value = re.sub(r"^answer\s*:\s*", "", answer.strip(), flags=re.I).strip().rstrip(".")
         correct = value.casefold() == gold.casefold() and finish == "stop"
-    return dict(correct=correct, strict=correct and not leak and count == 0, leak=leak,
-                reasoning_tokens=count, reasoning_missing=count is None)
+    strict = correct and not leak and audit.get("is_clean_nocot", count == 0)
+    return dict(correct=correct, strict=strict, leak=leak, reasoning_tokens=count,
+                reasoning_missing=count is None, **audit)
 
 
 def main():
@@ -311,7 +369,7 @@ def main():
         parser.error("--execute requires --model")
     tag = sha256(
         json.dumps(
-            ["unique-v1", args.protocol, args.model, args.row, args.seed, args.extra,
+            ["unique-v2", args.protocol, args.model, args.row, args.seed, args.extra,
              os.environ["OPENAI_BASE_URL"]], sort_keys=True
         ).encode()
     ).hexdigest()[:16]

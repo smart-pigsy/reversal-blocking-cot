@@ -26,10 +26,10 @@ EVAL_SEED = 202612071
 DEMO_SEED = 202612072
 LABELS = "ABCDE"
 LAST, FIRST, BOTH, REPEAT = "question_last", "question_first", "question_both", "repeat_r1"
-ARMS = {"compact20": (LAST, FIRST, BOTH, REPEAT), "big50": (LAST, FIRST), "typed_3hop": (LAST, FIRST)}
-HOPS = {"compact20": (2, 3, 4, 5), "big50": (3, 4, 5, 6), "typed_3hop": (3,)}
-WIDTH = {"compact20": 20, "big50": 50, "typed_3hop": 24}
-N = {"compact20": 50, "big50": 50, "typed_3hop": 120}
+ARMS = {"rows20": (LAST, FIRST, BOTH, REPEAT), "big50": (LAST, FIRST), "typed_3hop": (LAST, FIRST)}
+HOPS = {"rows20": (2, 3, 4, 5), "big50": (3, 4, 5, 6), "typed_3hop": (3,)}
+WIDTH = {"rows20": 20, "big50": 50, "typed_3hop": 24}
+N = {"rows20": 50, "big50": 50, "typed_3hop": 120}
 MODELS = ("varloop", "inkling_mini", "qwen38")
 MAX_TOKENS = 4
 ANSWER_SPEC = "one letter A–E, even if unsure"
@@ -52,7 +52,7 @@ cone cook cord core crop cube curl deck dish dock drive edge ember film fire
 
 
 def evaluation_pools(panel):
-    if panel == "compact20":
+    if panel == "rows20":
         return [COMPACT[i : i + 20] for i in range(0, len(COMPACT), 20)]
     if panel == "big50":
         return [[f"{prefix}-{i:02d}" for i in range(1, 51)] for prefix in BIG]
@@ -62,7 +62,7 @@ def evaluation_pools(panel):
 
 
 def demo_pools(panel, shot, hop):
-    if panel == "compact20":
+    if panel == "rows20":
         start = shot * 30
         return [COMPACT_DEMOS[start + i * 5 : start + (i + 1) * 5] for i in range(hop + 1)]
     if panel == "big50":
@@ -250,7 +250,7 @@ def verify_dataset(evaluation, demos):
 
 
 def allows_swa_overflow(panel, hop, arm):
-    return panel == "big50" or (panel == "compact20" and arm == REPEAT and hop >= 4)
+    return panel == "big50" or (panel == "rows20" and arm == REPEAT and hop >= 4)
 
 
 def render_item(base, arm):
@@ -265,7 +265,7 @@ def render_item(base, arm):
     blocks = []
     for source, target, table in zip(levels[:-1], levels[1:], base["tables"], strict=True):
         pairs = [f"{key}{separator}{value}" for key, value in table]
-        if panel == "compact20":
+        if panel == "rows20":
             pairs = ["; ".join(pairs[i : i + 4]) for i in range(0, len(pairs), 4)]
         blocks.append("\n".join([f"Table {source} -> {target}", *pairs]))
     layouts = {
@@ -346,7 +346,7 @@ def audit_tokenizers(rows, groups, *, loader=io.tokenizer_source):
         ):
             raise ValueError(f"{model}: compact entity is not a single token")
         for shot in range(2):
-            for panel in ("compact20", "typed_3hop"):
+            for panel in ("rows20", "typed_3hop"):
                 pools = demo_pools(panel, shot, max(HOPS[panel]))
                 assert_disjoint_first_tokens(tokenizer, *pools, LABELS)
                 assert_disjoint_first_tokens(

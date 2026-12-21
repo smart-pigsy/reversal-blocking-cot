@@ -21,7 +21,7 @@ The last command requires CPU PyTorch (tested with 2.7.0). It checks hashes, loa
 
 These are project-specific PyTorch dictionaries. The varloop loader reads `adapters` and the other two loaders read `weights`. Use the original base checkpoints and tokenizers. Each adapter is also subject to its base model's original license. Confirm the terms for use and redistribution with the respective distributor.
 
-For evaluation with these adapters, set the model paths and shell variables as in the [main README](../README.md). Use a fresh artifact directory. The commands below replace the training steps in §6.
+For evaluation with these adapters, run the shell setup in section 2 of [REPRODUCE.md](../REPRODUCE.md) from the repository root. Keep the same shell so that `M`, `ARTIFACT_ROOT`, `PYTHONPATH` and `MODEL_ROOT` stay set. Use a fresh artifact directory. The commands below replace the training steps in §6.
 
 ```bash
 V="$ARTIFACT_ROOT/results/E08_minimal_cot_slot_eval/full"

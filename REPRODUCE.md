@@ -133,6 +133,8 @@ python "$P/frontier.py" --suite matrix --row gpt_6_astra --model "$MODEL_ID" --e
 
 Configure direct-answer mode and disable prefix caching on any local server. The default `chat` protocol uses Chat Completions and accepts provider-specific JSON through `--extra`. A strict hit requires a correct answer, no visible reasoning and an explicit zero reasoning-token count. Positive counts flag a leak. Missing counts are recorded as `null` and tallied under `reasoning_missing` separately.
 
+The 9-bit XOR generator preserves leading zeros in both operands and the XOR result. Lookup-first programs read a nine-bit string from a table. Lookup-last programs use a string key such as `Q_001011010` and return an integer. Demonstrations have four table entries and evaluation items have twenty. The generator draws fresh examples in this format.
+
 The survey uses frozen row sizes as targets. Both dry runs and execution deduplicate programs within each arm, including demonstrations. The Python helper `plan(args, unique=True)` returns these same requests. Its legacy coverage mode with `unique=False` retains historical trial counts for named rows. New cube tasks reserve two distinct nonzero inputs for demonstrations and sample without replacement within each arm. This caps modulo 23 at 20 evaluation inputs and modulo 97 at 94. The CLI reports any reduction before execution.
 
 **Original Astra protocol.** The following dry run reconstructs 50 requests from the recorded programs and two demonstrations per order. Append `--execute` to send them to a Responses API endpoint with the environment variables above.
@@ -143,7 +145,18 @@ python "$P/frontier.py" --suite e20 --protocol astra-original --model gpt-6-astr
 
 This option uses the immediate-recall instructions, the original user template ending in `Answer:` plus one space, streamed Responses with low reasoning effort, a 64-token output limit and zero filler. The audit records contain parsed answers and token usage. The original HTTP bodies and response streams were not archived. See [protocol metadata](data/tasks/frontier_manifest.json).
 
+For live Astra scoring, install `tiktoken` and cache its vocabulary before sending requests.
+
+```bash
+python -m pip install tiktoken
+python -c 'import tiktoken; tiktoken.get_encoding("o200k_base")'
+```
+
+An Astra strict hit requires a correct, completed answer and all four checks. The API must report zero reasoning tokens. Total tokens must equal input plus output tokens. The response must contain a single integer, optionally prefixed by `Answer:`. Reported output tokens may exceed the visible text length by at most five tokens, measured with `o200k_base` before stripping whitespace. Missing usage counts fail the strict check.
+
 ### §§3–4 · Localization and generality
+
+Rebuild the two Caesar operand baselines on CPU from the repository root with `python experiments/02_whitebox/atlas/analyze.py --caesar-baselines`. Both use the same five folds and decode the predicted angle to the nearest letter. Allowing one letter of circular error gives 32/120 for linear ridge and 94/120 for RBF kernel ridge. The full probe run also fits the Core-exit linear probe to model activations.
 
 The atlas generates 9,597 programs covering 36 operators. Stages 1, 2, and 3a collect direct answers, residuals, and donor swaps (use `--cohorts varloop_p10` or `--cohorts qwen38_t1` for individual runs):
 

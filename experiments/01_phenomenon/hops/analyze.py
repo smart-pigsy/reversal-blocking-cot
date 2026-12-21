@@ -18,7 +18,7 @@ from .run_eval import AUDIT_PER_STRATUM, validate_startup
 
 PAIRS = {
     "big50": ((LAST, FIRST),),
-    "compact20": ((LAST, FIRST), (FIRST, REPEAT), (FIRST, BOTH)),
+    "rows20": ((LAST, FIRST), (FIRST, REPEAT), (FIRST, BOTH)),
     "typed_3hop": ((LAST, FIRST),),
 }
 ACCURACIES = ("Raw", "FC", "LOO")
@@ -127,7 +127,7 @@ def analyze(runs):
                 if origin["family"] == "inkling"
                 else "GDN＋全注意力"
             )
-            if swa_n and panel == "compact20" and arm == REPEAT:
+            if swa_n and panel == "rows20" and arm == REPEAT:
                 attention = "SWA-overflow (question_first)"
             cells.append(
                 {
@@ -203,7 +203,7 @@ def render_report(summary):
         "big50 并列展示 Inkling／varloop 的 SWA-overflow 与 Qwen3.8 的 GDN＋全注意力配置。"
         "Qwen3.8 的全注意力层没有 1,024 token 滑窗。",
         "",
-        "compact20 的 last／first／both 和 2–3 hop 的 repeat_r1 均在窗内。"
+        "rows20 的 last／first／both 和 2–3 hop 的 repeat_r1 均在窗内。"
         "Inkling／varloop 的 4–5 hop repeat_r1 从问题开始，并标记为 SWA-overflow (question_first)。",
         "",
     ]
@@ -230,7 +230,7 @@ def render_report(summary):
     lines += [
         "## 配对恢复与分解",
         "",
-        "big50 对比盲预填充与题目提前。compact20 对比 last → first → repeat_r1，"
+        "big50 对比盲预填充与题目提前。rows20 对比 last → first → repeat_r1，"
         "另列 first → both。Holm 校正在同一面板、转换和指标内覆盖所有组及 hop。",
         "",
     ]

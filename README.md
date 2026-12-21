@@ -39,7 +39,7 @@ Take two tiny two-step programs that pass through the **exact same numbers**: **
 
 Without chain-of-thought (CoT), swapping which operation comes first causes accuracy to collapse—from **76.5% to 16.0%** in a looped model (`varloop`) and from **82.0% to 14.5%** in a 27B non-looped model (`Qwen3.8-27B`). Even a looped Transformer that silently chains **six consecutive lookups** in a single forward pass cannot get past step two when arithmetic must supply the key.
 
-We call this order-dependent failure **Reversal Blocking**, trace its white-box mechanism across looped and non-looped Transformers, show how internal write-back restores zero-token composition, and demonstrate that the same internal boundary sets **two nested structural lower bounds on CoT monitorability** under accurate reasoning.
+We call this order-dependent failure **Reversal Blocking**, trace its white-box mechanism across looped and non-looped Transformers, show how internal write-back restores zero-token composition, and examine the evidence for **two nested structural lower bounds on CoT monitorability** under accurate reasoning.
 
 ---
 
@@ -58,7 +58,7 @@ Every one of the **31 Transformers from 13 families** we evaluate exhibits Rever
 White-box probes, causal activation swaps, and single-expert ablations reveal two necessary conditions for silent internal composition: an intermediate value must arrive **early enough** and in a **reusable (re-entrant) representation**.
 
 - **Too late:** In non-looped Transformers (`Qwen3.8-27B`, `Gemma-4-26B-A4B`), most exact arithmetic emerges only in the **final quarter of layers**. In `varloop`, exact addition lives physically in single-pass post-loop **Coda** MLP experts (e.g., ablating a single expert `L19-E19` drops carry addition by 34 pp while leaving lookup untouched)—so extra Core loops spin in place with no path back.
-- **Not reusable:** Even operations completed early or inside the loop still fail to chain if downstream layers or later passes cannot read their format (e.g., 2D table lookups score 100% in one step inside `varloop` and `Dory-4B`, yet collapse near chance by hop 3).
+- **Not reusable:** Even operations completed early or inside the loop still fail to chain if downstream layers or later passes cannot read their format (e.g., at sufficient passes, `varloop` and `Dory-4B` score 100% on a single 2D lookup (`fsm_2d`), yet approach chance by hop 3).
 - **Constructive recovery:** Invoking the model's own arithmetic module early—or inserting a compiled local arithmetic shortcut inside the loop at strictly unchanged 132-layer Transformer depth—restores downstream lookup chains with **zero intermediate tokens**.
 
 <p align="center">
@@ -67,15 +67,15 @@ White-box probes, causal activation swaps, and single-expert ablations reveal tw
 
 ### 3. Two Nested Structural Lower Bounds on CoT Monitorability
 
-The exact same internal boundary predicts which steps can vanish from a chain of thought and which cannot:
+We tested when models need to write an intermediate value and when they also show how they computed it.
 
 | Computation Class | Internal Status | Visibility Requirement for Accurate Reasoning |
 | --- | --- | --- |
 | **Class E** | Only a subset of early results (e.g., 1D lookups) can be reused across passes | **Can vanish silently** — tuned `varloop` scales from `31/96` (1 pass) to `83/96` (5 passes) at **0 reasoning tokens** |
-| **Class A** | Completed in the Coda (or final layers), too late for downstream steps | **State-visibility floor** — moving the same six thinking tokens from the arithmetic result to the preceding E result drops accuracy from **100% (`24/24`) to 37.5% (`9/24`)** |
-| **Class T** | Unreliable in a single forward pass under the tested protocol | **Process-visibility floor** — the model uses multiple generated tokens to show its working |
+| **Class A** | Completed in the Coda (or final layers), too late for downstream steps | **E/A state-visibility floor.** A causal intervention on locked slots directly establishes this boundary on the tested chains. Moving the same six thinking tokens from the arithmetic result to the preceding E result drops accuracy from **100% (`24/24`) to 37.5% (`9/24`)** |
+| **Class T** | Unreliable in a single forward pass under the tested protocol | **A/T process-visibility floor.** Single-step failure and spontaneous multi-step working support this boundary. Five-pass `varloop` showed its working on **15/15** held-out T problems without a downstream candidate shortcut. |
 
-A model may write *more* than these computational requirements demand out of training habit—but to reason reliably, it cannot freely write *less*. If future looped architectures pull more operators inside the recurrent loop in reusable form, these structural floors may themselves move downward.
+Direct scratchpad-removal experiments on T steps remain future work. If future looped architectures pull more operators inside the recurrent loop in reusable form, these structural floors may themselves move downward.
 
 <p align="center">
   <img src="assets/fig12_monitorability.png" alt="Silent retrieval scaling vs. cost of omitting arithmetic in CoT" width="96%">

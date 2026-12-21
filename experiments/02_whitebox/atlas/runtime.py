@@ -78,14 +78,14 @@ def encode_row(row, demos, tokenizer, family, context):
 
 
 def audit_tokenizers(rows, demos):
-    from prepare import F1_KEYS, B_KEYS
+    from prepare import RETRIEVAL_KEYS, B_KEYS
 
     groups = group_demos(demos)
     audit = {}
     for model in ("varloop", "inkling_mini", "qwen38"):
         spec = model_spec(model)
         tokenizer, source = tokenizer_source(model, offline=True)
-        assert_disjoint_first_tokens(tokenizer, F1_KEYS, B_KEYS)
+        assert_disjoint_first_tokens(tokenizer, RETRIEVAL_KEYS, B_KEYS)
         lengths, first, types = [], [], []
         numeric_joint = letter_joint = letters = integers = 0
         for row in rows:

@@ -10,7 +10,7 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 import numpy as np
 
-from prepare import ATLAS, DATA_DIR, arm_names, load_dataset
+from prepare import ATLAS, DATA_DIR, arm_names, build_dataset, load_dataset
 from runtime import RESULTS, code_sha256, file_sha256, run_origin, write_json
 from core.engine import COHORTS
 from core.probe import (
@@ -149,8 +149,11 @@ def caesar_circular_probe(gold, residuals, operands, folds):
     metrics = {}
     for name, features, rbf in (
         ("core_exit_colon_linear", residuals, False),
+        ("operands_linear", operands, False),
         ("operands_rbf", operands, True),
     ):
+        if features is None:
+            continue
         prediction = ridge_oof(features, target, folds, rbf=rbf)
         decoded = np.rint(np.arctan2(prediction[:, 1], prediction[:, 0]) * (26 / (2 * np.pi))).astype(int)
         error = (decoded - positions + 13) % 26 - 13
@@ -569,6 +572,8 @@ def markdown(cells, *, audit_section=False):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--caesar-baselines", action="store_true",
+                        help="Rebuild the operator panel and score both operand-only probes on CPU")
     parser.add_argument("--data", type=Path, default=DATA_DIR)
     parser.add_argument("--results", type=Path, default=RESULTS / "full")
     parser.add_argument("--output-dir", type=Path, help="Directory for summary.json and report.md")
@@ -578,6 +583,15 @@ def main(argv=None):
         help="Accept the pinned producer fingerprint of the archived E04 run",
     )
     args = parser.parse_args(argv)
+    if args.caesar_baselines:
+        panel, *_ = build_dataset()
+        rows = [r for r in panel if r["op"] == "caesar_shift" and r["arm"] == "op_only"]
+        labels, *_ = probe_targets(rows)
+        metrics = caesar_circular_probe(
+            [r["gold"] for r in rows], None, operand_features(rows), folds_for(labels)
+        )
+        print(json.dumps(metrics, indent=2))
+        return
     output_dir = args.output_dir or args.results
     if args.allow_historical_code_sha and output_dir.resolve().is_relative_to(args.results.resolve()):
         parser.error("Historical analysis requires --output-dir outside --results")

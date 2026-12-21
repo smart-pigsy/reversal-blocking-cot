@@ -25,7 +25,7 @@ atlas = import_module("experiments.02_whitebox.atlas.prepare")
 gpu = import_module(O + "order.shared").gpu_module()
 ADD, MOD, LOOK = "add_2d_carry", "mod_add_m23", "lookup_dict"
 SEED = 2026121502
-WIDTH = hop.WIDTH["compact20"]
+WIDTH = hop.WIDTH["rows20"]
 assert WIDTH == 20
 
 
@@ -140,7 +140,7 @@ def white(rng, counts):
         for s, split in enumerate(["discover", "hold"]):
             n = counts[s][j]
             if op == LOOK:
-                keys = atlas.F1_KEYS[12 * s : 12 * s + 12]
+                keys = atlas.RETRIEVAL_KEYS[12 * s : 12 * s + 12]
                 vals = range(10 + 40 * s, 50 + 40 * s)
                 pairs = rng.sample([(k, v) for k in keys for v in vals], n)
                 for i, (key, val) in enumerate(pairs):

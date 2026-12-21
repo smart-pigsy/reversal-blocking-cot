@@ -1,10 +1,15 @@
 from collections import Counter
 import json
+import re
+import subprocess
+import sys
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
 
 from core.engine import TASKS
+from core.operators import ATLAS
 import frontier
 import hygiene
 
@@ -40,7 +45,10 @@ def test_program_answers(op):
             prompt, gold = frontier.question(op, arm, i, 42)
             result = []
             # Only evaluate programs built in memory by the deterministic generator.
-            env = {"__builtins__": {"chr": chr, "ord": ord, "print": result.append}}
+            builtins = {"chr": chr, "ord": ord, "print": result.append}
+            if op == "xor_9bit":
+                builtins.update(dict=dict, int=int, format=format)
+            env = {"__builtins__": builtins}
             exec(prompt.split("\n", 1)[1], env)
             assert list(map(str, result)) == [gold]
 
@@ -92,3 +100,33 @@ def test_natural_traces():
     assert sum(g["all_lookups"] for g in groups.values()) == 720
     assert sum(g["correct"] for g in groups.values()) == 717
     assert sum(g["truncated"] for g in groups.values()) == 3
+
+
+def test_table_widths_and_operator_names():
+    tables = summary("tables")
+    for name, rows in tables.items():
+        widths = set()
+        for row in rows:
+            spans = [re.match(r"\\multicolumn\{(\d+)\}", cell) for cell in row]
+            widths.add(sum(int(span[1]) if span else 1 for span in spans))
+        assert len(widths) == 1, (name, widths)
+    catalog = tables["app_op_catalog"]
+    assert all(len(row) == 7 for row in catalog)
+    assert catalog[0][3] == catalog[1][3] == r"\textbf{Input Domain \& Constraints}"
+    families = {}
+    for family, op, expr, *_ in catalog[2:]:
+        key = op.removeprefix(r"\texttt{").removesuffix("}").replace(r"\_", "_")
+        families[key] = family
+        if key == "bitwise_and_4b":
+            assert expr == r"\texttt{v \& a}"
+    assert families == {op: spec.family for op, spec in ATLAS.items()}
+    cells = summary("nl_bridge")["track1_10models_elements"]["code_corr_30cells"]["cells"]
+    assert Counter(c["code_op"] for c in cells) == dict(add_2d_carry=10, sub_2digit=10, mod_mul_m23=10)
+
+
+def test_caesar_operand_probes():
+    script = Path(__file__).resolve().parents[1] / "experiments/02_whitebox/atlas/analyze.py"
+    metrics = json.loads(subprocess.check_output([sys.executable, str(script), "--caesar-baselines"]))
+    for name, hits in (("operands_linear", 32), ("operands_rbf", 94)):
+        assert metrics[name]["n"] == 120
+        assert metrics[name]["within_one_n"] == hits

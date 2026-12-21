@@ -36,10 +36,18 @@ LAST, FIRST = "question_last", "question_first"
 # design. Counts, rates, sample sizes and paired changes come from the JSON.
 N_CHOICES = 5
 COLLISIONS = (
-    ("Unique + tag", (("C5", "uniq/tag"), ("C2", "tag/uniq"), ("C0", "uniq/uniq"))),
-    ("One shared end", (("C3", "uniq/shr"), ("C1", "shr/uniq"))),
-    ("Numeric", (("C6", "tag/01–50"),)),
-    ("No unique token", (("C4", "tag/shr"), ("C7", "shr/tag"), ("C8", "bare shr"))),
+    ("Unique + tag", (
+        ("intra_suffix", "unique", "tag"),
+        ("intra_prefix", "tag", "unique"),
+        ("clean", "unique", "unique"),
+    )),
+    ("One shared end", (("cross_suffix", "unique", "shared"), ("cross_prefix", "shared", "unique"))),
+    ("Numeric", (("intra_prefix_cross_num", "tag", "01–50"),)),
+    ("No unique token", (
+        ("intra_prefix_cross_suffix", "tag", "shared"),
+        ("cross_prefix_intra_suffix", "shared", "tag"),
+        ("exact_shared", "shared", "—"),
+    )),
 )
 METRICS = (
     ("LOO", "loo_acc", VIOLET), ("FC", "forced_choice_acc", TEAL),
@@ -97,7 +105,7 @@ def query_groups(typed, clean):
     models = {
         VAR: f"varloop (p{typed['origins'][VAR]['passes']})",
         MINI: f"Inkling 2 Mini (p{typed['origins'][MINI]['passes']})",
-        QWEN: "Qwen3.8-27B (full attn)",
+        QWEN: "Qwen3.8-27B",
     }
     short, cells = [], []
     for cohort, label in models.items():
@@ -151,7 +159,7 @@ def query_groups(typed, clean):
 
 def coda_switch(summary):
     key = dict(module="e1", model_tag="TML-d24-varloop-research-p10",
-               order=FIRST, dataset="compact20", hop=4, kind="coda_layer")
+               order=FIRST, dataset="rows20", hop=4, kind="coda_layer")
     layers = summary["chain_a"]["coda_layers"]
     rows = [one(layers, **key, **{"pass": 10}, layer=i) for i in (22, 23)]
     n = shared(r["n"] for r in rows)
@@ -163,7 +171,7 @@ def coda_switch(summary):
         values = [checked_pct(r[metric], round(n * r[metric]), n) for r in rows]
         pairs.append((Pair(label, *values), color))
     r = rows[0]
-    note = f"varloop p{r['pass']} · {r['dataset']} · {r['hop']}-hop · 0-shot · n={n}"
+    note = f"varloop p{r['pass']} · 20 rows · {r['hop']}-hop · 0-shot · n={n}"
     return note, [r["layer"] for r in rows], pairs
 
 
@@ -178,7 +186,7 @@ class Series:
 
 def collision_series(summary):
     """Keep the Astra open-ended arm separate from the multiple-choice rerun."""
-    arms = {code for _, group in COLLISIONS for code, _ in group}
+    arms = {code for _, group in COLLISIONS for code, _, _ in group}
     p = summary["open"]["provenance"][VAR]["plan"]["passes"]
     series = []
     for model, name, color, kind, hop in (
@@ -194,7 +202,7 @@ def collision_series(summary):
             s = r["stratum"]
             if not all(s[k] == v for k, v in key.items()):
                 continue
-            code = s["arm"].split("_")[0]
+            code = s["arm"].partition("_")[2]
             if code in scores:
                 raise ValueError(f"Duplicate {model} {code}")
             cell = r[metric]
@@ -203,7 +211,7 @@ def collision_series(summary):
                 raise ValueError(f"Check open-ended Astra scoring for {code}")
             sizes.extend([r["n"], cell["n"]])
             scores[code] = checked_pct(cell["rate"], cell["correct"], cell["n"])
-        expected = arms if model == ASTRA else arms - {"C8"}
+        expected = arms if model == ASTRA else arms - {"exact_shared"}
         if scores.keys() != expected:
             raise ValueError(f"Check measured arms for {model}: {scores.keys() ^ expected}")
         series.append(Series(name, color, hop, shared(sizes), scores))
@@ -269,8 +277,8 @@ def draw_query(ax, groups):
             for px, value, ha in ((a-5, pair.left, "right"), (b+5, pair.right, "left")):
                 text(ax, px, y, number(value), 7.35, SLATE, align=ha,
                      bbox=dict(facecolor="white", edgecolor="none", pad=0.45))
-            # Call out the within-window, full-attention control.
-            if "(full attn)" in pair.name:
+            # Call out the within-window hybrid-attention control.
+            if pair.name == "Qwen3.8-27B":
                 ax.add_patch(Rectangle((221.8, y-5.65), 29.8, 11.3, facecolor=pal.STAGE_E,
                                        linewidth=0, zorder=2))
             text(ax, 249, y, signed(pair.delta), 7.75, TEAL, True, "right")
@@ -310,8 +318,7 @@ def draw_switch(ax, data):
 
 
 def draw_collisions(ax, series):
-    # The manuscript clips the suffix at x=198 pt. Keep that cut between words.
-    pal.panel_title(ax.figure, 3, 192, "(c) Cross-Table Prefix/Suffix Collision Law (E05.1)", 9.17)
+    pal.panel_title(ax.figure, 3, 192, "(c) Cross-Table Prefix/Suffix Collision Law", 9.17)
     chance = 100 / N_CHOICES
     chance_key = f"{N_CHOICES}-way chance ({number(chance)}%)"
     dash, gray = (3.4, 2.4), pal.GRAY
@@ -346,14 +353,16 @@ def draw_collisions(ax, series):
 
     x = left
     spacing, width = 11.65, 10.35
+    text(ax, left - 4.5, 327, "Prefix", 7.35, SLATE, True, "right")
+    text(ax, left - 4.5, 339, "Suffix", 7.35, SLATE, True, "right")
     for heading, columns in COLLISIONS:
         if x > left:
             rule(ax, x, 217, x, 344, pal.LINE, 0.65, (2.5, 2.5))
         text(ax, x + stride*len(columns)/2, 221.6, heading, 7.95, INK, True, "center")
-        for code, label in columns:
+        for code, pre, post in columns:
             cx = x + stride/2
-            text(ax, cx, 327, code, 7.9, INK, True, "center")
-            text(ax, cx, 339, label, 7.4, SLATE, align="center")
+            text(ax, cx, 327, pre, 7.45, INK, False, "center")
+            text(ax, cx, 339, post, 7.45, SLATE, align="center")
             for s, dx in zip(series, (-spacing, 0, spacing)):
                 if code not in s.scores:
                     continue
@@ -371,10 +380,10 @@ def draw_collisions(ax, series):
 
 
 def main():
-    groups = query_groups(read(E02 / "compact20_typed3hop_clean_summary.json"),
+    groups = query_groups(read(E02 / "rows20_typed3hop_clean_summary.json"),
                           read(E02 / "loop_lens_45deg_summary.json"))
     switch = coda_switch(read(DATA / "E09_coda_refusal_switch/summary.json"))
-    series = collision_series(read(DATA / "E05_1_prefix_suffix_2x2/summary.json"))
+    series = collision_series(read(DATA / "prefix_suffix_2x2/summary.json"))
     for heading, detail, pairs in groups:
         print(heading, detail)
         for pair in pairs:
@@ -382,10 +391,11 @@ def main():
     print(switch[0], switch[1])
     for pair, _ in switch[2]:
         print(f"  {pair.name}: {pair.left:.1f}% -> {pair.right:.1f}% ({signed(pair.delta)} pp)")
-    print("E05.1 Query-First", *(f"{s.name} (n={s.n})" for s in series))
+    print("Query-first prefix/suffix results", *(f"{s.name} (n={s.n})" for s in series))
     for _, columns in COLLISIONS:
-        for code, label in columns:
-            print(f"  {code} {label:10}", *(f"{s.scores[code]:5.1f}%" if code in s.scores
+        for code, pre, post in columns:
+            label = f"{pre}/{post}"
+            print(f"  {label:14}", *(f"{s.scores[code]:5.1f}%" if code in s.scores
                                             else "  n/a " for s in series))
 
     with mpl.rc_context(STYLE):
