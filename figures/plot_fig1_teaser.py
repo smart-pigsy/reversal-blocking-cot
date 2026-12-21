@@ -69,15 +69,36 @@ def reversal_data():
     astra = next(r for r in data["pillar1_operators"] if r["op"] == "mod_mul_m733")
     pair = [astra[k] for k in ("E4_to_op_k0", "op_to_E4_k0")]
     if any(not math.isclose(r["hits"] / r["n"], r["acc"]) for r in pair):
-        raise ValueError("Check Astra four-lookup counts")
-    series.append(Reversal("GPT-6 Astra (Frontier)", "a×b mod 733", *(r["acc"] for r in pair), 0))
+        raise ValueError("Check Astra four-parity-update counts")
+    series.append(Reversal("GPT-6 Astra (Frontier)", "4 parity · a×b mod 733", *(r["acc"] for r in pair), 0))
     return badge, example, series
 
 
 def thinking_data():
     """Compare the same items at an equal writing budget, then score silent answers."""
     sample = monitor.read(SUMMARY / "examples.json")
-    tokens, rows = sample["writing_tokens"], sample["writing"]
+    audit = SUMMARY.parent / "audit"
+    panel = {r["item_id"]: r for r in map(json.loads, (audit / "e08_panel.jsonl").read_text().splitlines())
+             if r["family"] == "E_A_E"}
+    records = [r for r in map(json.loads, (audit / "e08_locked.jsonl").read_text().splitlines())
+               if r["passes"] == 4 and r["family"] == "E_A_E"]
+    tokens = sample["writing_tokens"]
+    rows = []
+    for policy, step in (("minimal_eat", 2), ("anti_ea", 1)):
+        arm = [r for r in records if r["policy"] == policy]
+        if len(arm) != 24 or {r["item_id"] for r in arm} != panel.keys():
+            raise ValueError(f"Unmatched writing items for {policy}")
+        hits = 0
+        for r in arm:
+            item = panel[r["item_id"]]
+            correct = r["answer"].strip() == str(item["gold"])
+            if not (r["thought_tokens"] == tokens == 6 and r["first_int_em"] == correct
+                    and r["thought"] == f"s{step} = {item['states'][step]}\n"):
+                raise ValueError(f"Check writing record {r['item_id']} ({policy})")
+            hits += correct
+        rows.append([step - 1, hits, len(arm)])
+    if rows != sample["writing"] or len(records) != 48:
+        raise ValueError("Writing examples disagree with the paired audit records")
     ladder = monitor.ladder(monitor.read(monitor.LADDER), monitor.read(monitor.CROSS))
     silent = []
     for passes in (1, 5):

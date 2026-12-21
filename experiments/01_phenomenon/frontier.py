@@ -1,7 +1,7 @@
 """Two-shot reversal sweep, targeted frontier backfill and element tasks.
 
 Without --execute the program only builds the plan. Supply the model name as
-advertised by a compatible chat completions server, separately from the row ID.
+advertised by the endpoint, separately from the survey row ID.
 """
 
 import argparse
@@ -24,6 +24,11 @@ from core.score import THINKING
 WALL = json.loads((TASKS.parent / "summary/cross_model_reversal_31.json").read_text())
 OPERATORS = [o["op_id"] for o in WALL["operators"]]
 ARMS = ("single", "fwd", "rev")
+ASTRA_SYSTEM = (
+    "You are operating in immediate-recall mode. Do not plan, do not verify, do not reconsider, "
+    "do not use scratch space. Emit the final answer as the very first token of your reply and stop."
+)
+CUBE_MODULI = {"cube_mod_23": 23, "cube_mod_97": 97}
 
 
 def operation(op, rng):
@@ -64,12 +69,26 @@ def operation(op, rng):
 def question(op, arm, index, seed):
     rng = random.Random(f"{seed}/{op}/{arm}/{index}")
     expr, domain, fn = operation(op, rng)
-    v = rng.choice(domain)
+    if op in CUBE_MODULI:
+        # The two negative indices reserve the first two distinct operands for demos.
+        random.Random(f"{seed}/{op}/{arm}").shuffle(domain)
+        if not -2 <= index < len(domain) - 2:
+            raise ValueError("Cube index outside the available operands")
+        v = domain[index + 2]
+    else:
+        v = rng.choice(domain)
     lines = [f"v = {v!r}"]
     if arm == "fwd":
         keys = rng.sample([x for x in domain if x != v], 19) + [v]
         rng.shuffle(keys)
-        table = dict(zip(keys, rng.sample(domain, 20)))
+        if op in CUBE_MODULI:
+            # Also sample the operand *after* lookup without replacement.
+            operand = domain[-(index + 3)]
+            values = rng.sample([x for x in domain if x != operand], 19)
+            values.insert(keys.index(v), operand)
+        else:
+            values = rng.sample(domain, 20)
+        table = dict(zip(keys, values))
         lines.extend([f"T = {table!r}", "v = T[v]"])
         v = table[v]
     lines.append("v = " + expr)
@@ -90,27 +109,59 @@ def question(op, arm, index, seed):
     ), str(v)
 
 
-def turns(prompt, demos=()):
-    messages = [dict(role="system", content=SYSTEM)]
+def turns(prompt, demos=(), system=SYSTEM):
+    messages = [dict(role="system", content=system)]
     for q, a in demos:
         messages.extend([dict(role="user", content=q), dict(role="assistant", content=str(a))])
     return messages + [dict(role="user", content=prompt)]
 
 
-def plan(args):
+def matrix_arm(op, arm, seed, target):
+    """Build distinct examples and evaluation programs in deterministic draw order."""
+    limit = target
+    if op in CUBE_MODULI:
+        limit = min(target, CUBE_MODULI[op] - 3)
+    elif arm == "single" and op in ("mul_const7", "floordiv_7"):
+        limit = min(target, 90 - 2)
+    elif arm == "single" and op == "caesar_shift":
+        limit = min(target, 26 * 9 - 2)
+
+    seen = set()
+    programs = []
+    # Cubes are permutations. Bound retries for other finite generators as well.
+    for index in range(-2, max(100, 20 * limit)):
+        prompt, gold = question(op, arm, index, seed)
+        if prompt in seen:
+            continue
+        seen.add(prompt)
+        programs.append((prompt, gold))
+        if len(programs) == limit + 2:
+            break
+    if len(programs) != limit + 2:
+        raise ValueError(f"Exhausted distinct draws for {op}/{arm}. Reduce --n.")
+    return programs[:2], programs[2:]
+
+
+def plan(args, *, unique=False):
+    """Expose historical row sizes for coverage checks. Live plans use unique=True."""
     if args.suite.startswith("elements"):
         for r in json.loads((TASKS / (args.suite + ".json")).read_text()):
             yield r["id"], r["exp"] + "/" + r["arm"], turns(r["prompt"]), str(r["gold"])
     elif args.suite == "e20":
         data = json.loads((TASKS / "frontier.json").read_text())
+        original = getattr(args, "protocol", "chat") == "astra-original"
 
         def prompt(r):
+            if original:
+                return ("Give only the final value of v after executing this Python code. "
+                        "For strings, omit the quotation marks.\n\n" + r["statement"] + "\nAnswer: ")
             return "Return only the final integer v.\n" + r["statement"]
 
         for r in data["dataset"]:
             examples = [(prompt(ex), ex["gold"]) for ex in data["demos"] if ex["cell_key"] == r["cell_key"]]
             assert len(examples) == 2
-            yield r["id"], r["arm"], turns(prompt(r), examples), str(r["gold"])
+            messages = turns(prompt(r), examples, ASTRA_SYSTEM if original else SYSTEM)
+            yield r["id"], r["arm"], messages, str(r["gold"])
     elif args.suite == "keys":
         from hygiene import collisions
 
@@ -129,9 +180,17 @@ def plan(args):
                 if args.suite == "hard" and arm != "single":
                     continue
                 n = model["cells"][op].get(arm + "_n", 0) if model else args.n
-                examples = [question(op, arm, i, args.seed) for i in (-2, -1)]
-                for i in range(n):
-                    q, y = question(op, arm, i, args.seed)
+                if n <= 0:
+                    continue
+                examples, programs = matrix_arm(op, arm, args.seed, n)
+                # Legacy coverage readers count historical trial slots. Both CLI modes
+                # send only the distinct programs, even for a frozen row with more slots.
+                if n > len(programs):
+                    if unique or not model:
+                        print(f"{op}/{arm}: limiting {n} requested items to {len(programs)} unique inputs")
+                    else:
+                        programs = [programs[i % len(programs)] for i in range(n)]
+                for i, (q, y) in enumerate(programs):
                     yield f"{op}/{arm}/{i}", f"{op}/{arm}", turns(q, examples), y
 
 
@@ -152,36 +211,76 @@ def endpoint(value):
     return parts
 
 
-def request(model, messages, extra):
-    payload = dict(temperature=0, max_tokens=24)
-    payload.update(extra)
-    payload.update(model=model, messages=messages)
+def read_stream(response):
+    """Read text deltas and the final usage object from a Responses event stream."""
+    text, data = [], []
+    for line in response:
+        line = line.decode("utf-8").strip()
+        if line.startswith("data:"):
+            data.append(line[5:].lstrip())
+        elif not line and data:
+            event = json.loads("\n".join(data))
+            data.clear()
+            kind = event["type"]
+            if kind == "response.output_text.delta":
+                text.append(event["delta"])
+            elif kind == "response.completed":
+                return "".join(text), event["response"].get("usage") or {}
+            elif kind in ("error", "response.failed", "response.incomplete"):
+                raise RuntimeError(f"Responses API event: {kind}")
+    raise RuntimeError("Incomplete Responses stream")
+
+
+def request(model, messages, extra, protocol="chat"):
+    if protocol == "astra-original":
+        route = "/responses"
+        payload = dict(model=model, instructions=messages[0]["content"], input=messages[1:],
+                       reasoning={"effort": "low"}, max_output_tokens=64, store=False, stream=True)
+    else:
+        route = "/chat/completions"
+        payload = dict(temperature=0, max_tokens=24)
+        payload.update(extra)
+        payload.update(model=model, messages=messages)
     parts = endpoint(os.environ["OPENAI_BASE_URL"])
     transport = HTTPSConnection if parts.scheme == "https" else HTTPConnection
     conn = transport(parts.hostname, parts.port, timeout=120)
     headers = {"Content-Type": "application/json",
                "Authorization": " ".join(("Bearer", os.environ["OPENAI_API_KEY"]))}
+    if protocol == "astra-original":
+        headers["Accept"] = "text/event-stream"
     try:
-        conn.request("POST", parts.path.rstrip("/") + "/chat/completions",
+        conn.request("POST", parts.path.rstrip("/") + route,
                      body=json.dumps(payload).encode(), headers=headers)
         with conn.getresponse() as response:
             if response.status != 200:
                 raise RuntimeError(f"API returned HTTP {response.status}")
+            if protocol == "astra-original":
+                answer, usage = read_stream(response)
+                return answer, False, "stop", usage
             obj = json.load(response)
     finally:
         conn.close()
     choice = obj["choices"][0]
     msg = choice["message"]
-    answer = msg.get("content") or ""
-    usage = obj.get("usage") or {}
-    details = usage.get("completion_tokens_details") or {}
-    leak = bool(
-        THINKING.search(answer)
-        or msg.get("reasoning_content")
-        or msg.get("reasoning")
-        or details.get("reasoning_tokens", 0)
-    )
-    return answer, leak, choice["finish_reason"]
+    reasoning = bool(msg.get("reasoning_content") or msg.get("reasoning"))
+    return msg.get("content") or "", reasoning, choice["finish_reason"], obj.get("usage") or {}
+
+
+def score(answer, reasoning, finish, usage, gold, protocol):
+    original = protocol == "astra-original"
+    details = usage.get("output_tokens_details" if original else "completion_tokens_details") or {}
+    count = details.get("reasoning_tokens")
+    if type(count) is not int or count < 0:
+        count = None
+    leak = bool(reasoning or THINKING.search(answer) or count)
+    if original:
+        match = re.fullmatch(r"(?:Answer:\s*)?(0|-?[1-9][0-9]*)", answer.strip())
+        correct = bool(match and match[1] == gold and finish == "stop")
+    else:
+        value = re.sub(r"^answer\s*:\s*", "", answer.strip(), flags=re.I).strip().rstrip(".")
+        correct = value.casefold() == gold.casefold() and finish == "stop"
+    return dict(correct=correct, strict=correct and not leak and count == 0, leak=leak,
+                reasoning_tokens=count, reasoning_missing=count is None)
 
 
 def main():
@@ -191,15 +290,20 @@ def main():
         choices=["matrix", "backfill", "hard", "e20", "keys", "elements_1", "elements_2", "elements_3"],
         default="matrix",
     )
-    parser.add_argument("--row", help="Row ID to reproduce measured arm sizes and omissions")
+    parser.add_argument("--row", help="Use frozen arm targets and omissions, subject to input capacity")
     parser.add_argument("--model")
+    parser.add_argument("--protocol", choices=("chat", "astra-original"), default="chat")
     parser.add_argument("--n", type=int, default=10)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--extra", type=json.loads, default={}, help="Provider-specific JSON request options")
     parser.add_argument("--execute", action="store_true")
     parser.add_argument("--out-dir", type=Path, default=ARTIFACT_ROOT / "api")
     args = parser.parse_args()
-    jobs = list(plan(args))
+    if args.n <= 0:
+        parser.error("--n must be positive")
+    if args.protocol == "astra-original" and (args.suite != "e20" or args.extra):
+        parser.error("astra-original requires --suite e20 and fixed request options")
+    jobs = list(plan(args, unique=True))
     print(len(jobs), "requests planned")
     if not args.execute:
         return
@@ -207,7 +311,8 @@ def main():
         parser.error("--execute requires --model")
     tag = sha256(
         json.dumps(
-            [args.model, args.row, args.seed, args.extra, os.environ["OPENAI_BASE_URL"]], sort_keys=True
+            ["unique-v1", args.protocol, args.model, args.row, args.seed, args.extra,
+             os.environ["OPENAI_BASE_URL"]], sort_keys=True
         ).encode()
     ).hexdigest()[:16]
     folder = args.out_dir / args.suite / tag
@@ -218,17 +323,17 @@ def main():
     with journal.open("a") as stream:
         for key, group, prompt, gold in jobs:
             if key not in saved:
-                answer, leak, finish = request(args.model, prompt, args.extra)
-                value = re.sub(r"^answer\s*:\s*", "", answer.strip(), flags=re.I).strip().rstrip(".")
-                correct = value.casefold() == gold.casefold() and finish == "stop"
-                saved[key] = dict(id=key, correct=correct, strict=correct and not leak, leak=leak)
+                result = request(args.model, prompt, args.extra, args.protocol)
+                saved[key] = dict(id=key, **score(*result, gold, args.protocol))
                 print(json.dumps(saved[key]), file=stream, flush=True)
             groups[group].append(saved[key])
+    fields = ("correct", "strict", "leak", "reasoning_missing")
     stats = {
-        g: dict(n=len(rows), **{k: sum(r[k] for r in rows) for k in ("correct", "strict", "leak")})
+        g: dict(n=len(rows), **{k: sum(r[k] for r in rows) for k in fields})
         for g, rows in groups.items()
     }
-    (folder / "summary.json").write_text(json.dumps(dict(model=args.model, groups=stats), indent=2) + "\n")
+    report = dict(model=args.model, protocol=args.protocol, groups=stats)
+    (folder / "summary.json").write_text(json.dumps(report, indent=2) + "\n")
     print(folder)
 
 

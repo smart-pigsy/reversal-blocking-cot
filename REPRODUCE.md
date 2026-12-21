@@ -1,16 +1,18 @@
 # Full Reproduction Guide
 
-This guide covers CPU figure/weight verification and full GPU reproduction for all sections (§§2–6) of **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**.
+This guide covers CPU figure/weight verification and the available GPU and API experiments for §§2–6 of **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**.
 
 ## 1. Environment setup
 
-Run commands from the repository root with Python 3.10–3.12. On Debian/Ubuntu, install the PDF/SVG libraries and fonts once:
+Run commands from the repository root with Python 3.10–3.12. The CPU checks were verified on Linux. On Debian/Ubuntu, install the PDF/SVG libraries and fonts once:
 
 ```bash
 sudo apt-get install poppler-utils libcairo2 librsvg2-2 libglib2.0-0 fonts-dejavu-core fonts-liberation2
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+# Additional dependency for CPU weight verification
+python -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cpu
 ```
 
 ### Offline CPU verification (no GPU / API / weights download needed)
@@ -19,7 +21,7 @@ python -m pip install -r requirements.txt
 # Reproduce all 15 vector PDFs (main text + appendix) from bundled summaries
 python figures/reproduce_all_figures.py --out-dir outputs/figures
 
-# Syntax check + 34 unit tests
+# Syntax check and offline tests
 python -m compileall -q .
 pytest tests/
 
@@ -27,6 +29,31 @@ pytest tests/
 (cd weights && sha256sum -c SHA256SUMS.txt)
 PYTHONPATH="$PWD" OMP_NUM_THREADS=1 python experiments/03_interventions/verify_weights.py
 ```
+
+For the checksum step on macOS use `(cd weights && shasum -a 256 -c SHA256SUMS.txt)`. Use a separate CUDA environment for GPU runs.
+
+### What can be checked offline?
+
+Run `pytest -q tests/test_audit_records.py` to recompute the following comparisons directly from [data/audit/](data/audit/). No model download is needed.
+
+- **Table 15 and Figure 12b.** Join the 72 programs in `e08_panel.jsonl` to the 432 outputs in `e08_locked.jsonl` by `item_id`. Each item has two policies at three, four and five passes. The audit uses the original minimal policy and the corrected reassignment run. The correction skips attempted earlier assignments while retaining eligible calculations in the later scratchpad. The released locked summary excludes the older base-model comparisons.
+- **Figure 1c.** At four passes, both policies write the correct intermediate value in six recorded thinking tokens on every E–A–E item. Final accuracy is 24/24 versus 9/24. The test checks the exact text and stored token counts. Re-tokenization requires the original model tokenizer.
+- **Figure 1a.** Join `e20_astra.jsonl` to `data/tasks/frontier.json` by full ID. The two orders independently sample four parity-conditioned updates and a multiplication modulo 733 (25/25 versus 1/25). Figure 3 uses a separate single-lookup survey (10/10 versus 8/30 for this model and modulus).
+
+In the E08 summary, the minimal policy covers 144 programs. For the 72 eligible programs use the two `anti_ea` rows per pass (ID and OOD). The paired minimal count equals the reassigned count plus `left_only` minus `right_only`. In `locked.json`, `False` and `True` indicate absence and presence of a later T step, respectively. Rows are ordered by passes 3, 4, 5. A restoration attempt must begin the raw scratchpad with an assignment to `s2`. The first integer after the assignment sign matches the gold value in 18, 19 and 22 cases.
+
+### Scope of the release
+
+The frozen table cells are in [tables.json](data/summary/tables.json). Rerunning model inference requires the corresponding checkpoints or endpoint access.
+
+| Evidence | Available inputs and outputs |
+| --- | --- |
+| §2 matched order and lookup depth | Task generators, scoring and model runners under `experiments/01_phenomenon/`. Figure 3 uses frozen survey counts. The matrix command generates fresh programs. |
+| Tables 1–3, 36 operators | The atlas generator rebuilds the program panel. Tables 2–3 give frozen eight-model results in `app_model_totals` and `app_8models`. The atlas runner covers the cohorts listed in `core/engine.py`, a subset of the full comparison. |
+| Tables 7–8, §5 interventions | Task bank, GPU runner, audit code and compiled weights. CPU checks cover the bundled circuits. |
+| Tables 9–15, §6 adapters | Training and evaluation code for the listed model runs, bundled adapters and frozen comparisons. Table 15 also has the paired offline audit above. |
+| GPQA Diamond and SimpleQA Verified | Aggregate results in §6 and the free-generation appendix of the paper. The benchmark inputs and individual completions are outside this release. The included natural trace audit covers the separate 48-program experiment. |
+| Tables 22–25, language tasks | Frozen table cells and element task banks. The API commands below run the supplied element prompts. |
 
 The survey PDF retains the manuscript filename `fig_sec2_33model_wall.pdf`; its data and labels cover exactly 31 models.
 
@@ -104,7 +131,17 @@ To execute against an OpenAI-compatible endpoint, supply `OPENAI_BASE_URL` (incl
 python "$P/frontier.py" --suite matrix --row gpt_6_astra --model "$MODEL_ID" --execute
 ```
 
-Configure direct-answer mode and disable prefix caching on any local server. Use `--extra` for provider-specific JSON options.
+Configure direct-answer mode and disable prefix caching on any local server. The default `chat` protocol uses Chat Completions and accepts provider-specific JSON through `--extra`. A strict hit requires a correct answer, no visible reasoning and an explicit zero reasoning-token count. Positive counts flag a leak. Missing counts are recorded as `null` and tallied under `reasoning_missing` separately.
+
+The survey uses frozen row sizes as targets. Both dry runs and execution deduplicate programs within each arm, including demonstrations. The Python helper `plan(args, unique=True)` returns these same requests. Its legacy coverage mode with `unique=False` retains historical trial counts for named rows. New cube tasks reserve two distinct nonzero inputs for demonstrations and sample without replacement within each arm. This caps modulo 23 at 20 evaluation inputs and modulo 97 at 94. The CLI reports any reduction before execution.
+
+**Original Astra protocol.** The following dry run reconstructs 50 requests from the recorded programs and two demonstrations per order. Append `--execute` to send them to a Responses API endpoint with the environment variables above.
+
+```bash
+python "$P/frontier.py" --suite e20 --protocol astra-original --model gpt-6-astra
+```
+
+This option uses the immediate-recall instructions, the original user template ending in `Answer:` plus one space, streamed Responses with low reasoning effort, a 64-token output limit and zero filler. The audit records contain parsed answers and token usage. The original HTTP bodies and response streams were not archived. See [protocol metadata](data/tasks/frontier_manifest.json).
 
 ### §§3–4 · Localization and generality
 
@@ -128,6 +165,8 @@ for step in inputs run probes; do python "$W/dory/$step.py"; done
 ```
 
 ### §5 · Internal write-back
+
+**Hardware check.** The GPU runner in `experiments/03_interventions/run.py` asserts that exactly one CUDA device is visible and that its name contains `H200`. Select one H200 with `CUDA_VISIBLE_DEVICES` before running this section. CPU weight verification is independent of this requirement.
 
 ```bash
 python "$I/bank.py"

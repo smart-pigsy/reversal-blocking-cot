@@ -13,7 +13,7 @@
 </p>
 
 <p>
-  <a href="paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF%20(43%20pp)-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"></a>
+  <a href="paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF%20(45%20pp)-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"></a>
   <a href="REPRODUCE.md"><img src="https://img.shields.io/badge/Reproduce-Guide-1F6F78?style=flat-square&logo=readthedocs&logoColor=white" alt="Reproduction Guide"></a>
   <a href="weights/README.md"><img src="https://img.shields.io/badge/Weights-12%20Bundled%20(.pt)-C85A32?style=flat-square&logo=pytorch&logoColor=white" alt="Bundled Weights"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-334155?style=flat-square" alt="Apache 2.0 License"></a>
@@ -71,9 +71,9 @@ The exact same internal boundary predicts which steps can vanish from a chain of
 
 | Computation Class | Internal Status | Visibility Requirement for Accurate Reasoning |
 | --- | --- | --- |
-| **Class E (re-entrant)** | Early & reusable (e.g., 1D lookups) | **Can vanish silently** — tuned `varloop` scales from `31/96` (1 pass) to `83/96` (5 passes) at **0 reasoning tokens** |
-| **Class A** | Late or non-re-entrant (e.g., exact addition) | **State-visibility floor** — intermediate answer must appear on the page; reallocating the exact same 6 thinking tokens from arithmetic to lookup drops accuracy from **100% (`24/24`) to 37.5% (`9/24`)** |
-| **Class T** | Beyond single forward pass | **Process-visibility floor** — model must unfold multi-step working across autoregressive tokens |
+| **Class E** | Only a subset of early results (e.g., 1D lookups) can be reused across passes | **Can vanish silently** — tuned `varloop` scales from `31/96` (1 pass) to `83/96` (5 passes) at **0 reasoning tokens** |
+| **Class A** | Completed in the Coda (or final layers), too late for downstream steps | **State-visibility floor** — moving the same six thinking tokens from the arithmetic result to the preceding E result drops accuracy from **100% (`24/24`) to 37.5% (`9/24`)** |
+| **Class T** | Unreliable in a single forward pass under the tested protocol | **Process-visibility floor** — the model uses multiple generated tokens to show its working |
 
 A model may write *more* than these computational requirements demand out of training habit—but to reason reliably, it cannot freely write *less*. If future looped architectures pull more operators inside the recurrent loop in reusable form, these structural floors may themselves move downward.
 
@@ -83,30 +83,33 @@ A model may write *more* than these computational requirements demand out of tra
 
 ---
 
-## Quick Start (CPU, < 1 Minute)
+## Quick Start (CPU)
 
-No GPU, model checkpoint, API key, or LaTeX installation is required to verify our tests, bundled weights, and reproduce **all 15 publication vector PDFs** offline:
+Verified on Linux with Python 3.10. Install the system libraries and fonts first. On Debian or Ubuntu, run
+
+```bash
+sudo apt-get install poppler-utils libcairo2 librsvg2-2 libglib2.0-0 fonts-dejavu-core fonts-liberation2
+```
+
+The offline tests and figure scripts use `requirements.txt`. Verifying the bundled weights also requires CPU PyTorch. After setup, the commands below run without an API key or base checkpoint.
 
 ```bash
 git clone https://github.com/smart-pigsy/reversal-blocking-cot.git
 cd reversal-blocking-cot
-
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cpu
 
-# 1. Reproduce all 15 main-text & appendix vector PDFs offline
+# Rebuild all 15 publication PDFs and check the item-level results
 python figures/reproduce_all_figures.py --out-dir outputs/figures
-
-# 2. Run all 34 unit & integrity tests
 pytest tests/
 
-# 3. Verify all 12 bundled .pt adapters & compiled modules on CPU
+# Verify all 12 adapters and compiled modules
 (cd weights && sha256sum -c SHA256SUMS.txt)
 PYTHONPATH="$PWD" OMP_NUM_THREADS=1 python experiments/03_interventions/verify_weights.py
 ```
 
-> On Debian/Ubuntu, install system PDF/font dependencies once if needed:
-> `sudo apt-get install poppler-utils libcairo2 librsvg2-2 libglib2.0-0 fonts-dejavu-core fonts-liberation2`
+On macOS, use `(cd weights && shasum -a 256 -c SHA256SUMS.txt)` for the checksum step.
 
 For full GPU & API experiment commands across §§2–6, see **[REPRODUCE.md](REPRODUCE.md)** and **[weights/README.md](weights/README.md)**.
 
@@ -116,7 +119,7 @@ For full GPU & API experiment commands across §§2–6, see **[REPRODUCE.md](RE
 
 | Path | Description |
 | --- | --- |
-| [`paper.pdf`](paper.pdf) | Full 43-page manuscript (main text + appendices) |
+| [`paper.pdf`](paper.pdf) | Full 45-page manuscript (main text + appendices) |
 | [`REPRODUCE.md`](REPRODUCE.md) | Step-by-step GPU & API reproduction commands for §§2–6 |
 | [`core/`](core/) | Operators, direct-answer templates, scoring, probes, uncached execution, model adapters |
 | [`experiments/01_phenomenon/`](experiments/01_phenomenon/) | §2 matched trajectories, 31-model survey, multi-hop lookup scaling, hygiene & NL controls |
@@ -125,8 +128,9 @@ For full GPU & API experiment commands across §§2–6, see **[REPRODUCE.md](RE
 | [`experiments/04_monitorability/`](experiments/04_monitorability/) | §6 free-form trace audits, 0.005% tail LoRA tuning, deep-E ladder & locked-slot swaps |
 | [`figures/`](figures/) | Standalone offline vector plotting scripts for all 15 figures |
 | [`data/`](data/) | Frozen summary JSONs (`data/summary/`) and compact task banks (`data/tasks/`) |
+| [`data/audit/`](data/audit/) | Item-level evidence for Figures 1a, 1c and 12b and Table 15. Run `pytest tests/test_audit_records.py` offline. |
 | [`weights/`](weights/) | 12 bundled `.pt` files: 3 tail LoRA adapters + 9 compiled write-back modules ([guide](weights/README.md)) |
-| [`tests/`](tests/) | 34 unit tests covering operators, parsers, replay parity, survey grid, and trace audits |
+| [`tests/`](tests/) | Tests covering operators, parsers, replay parity, survey grid, and trace audits |
 
 ---
 

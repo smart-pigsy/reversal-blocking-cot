@@ -1,0 +1,15 @@
+{
+  "task_type": "four_parity_conditioned_updates",
+  "multiplication_modulus": 733,
+  "order_is_paired": false,
+  "order_test": "Fisher (unpaired)",
+  "shots": 2,
+  "filler_k": 0,
+  "arms": {
+    "E4_to_op": "Four parity updates followed by modular multiplication",
+    "op_to_E4": "Modular multiplication followed by four parity updates"
+  },
+  "protocol": "astra-original",
+  "request_source": "Reconstructed from the frozen programs, demonstrations and prompt template",
+  "response_source": "Recorded parsed answers and token usage"
+}
