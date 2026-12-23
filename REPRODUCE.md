@@ -4,11 +4,10 @@ This guide covers CPU figure/weight verification and the available GPU and API e
 
 ## 1. Environment setup
 
-Run commands from the repository root with Python 3.10–3.12. The CPU checks were verified on Linux. On Debian/Ubuntu, install the PDF/SVG libraries and fonts once:
+Run the following commands from the repository root. We verified the V4.1 renderer and CPU tests on Linux with CPython 3.11. Use the pinned NumPy, Matplotlib, fontTools and Pillow versions for matching PDF output. The renderer uses Matplotlib’s non-interactive Agg backend and embeds the Source Sans 3 Regular, Semibold and Bold faces in [figures/v41/fonts](figures/v41/fonts/). Matplotlib supplies the DejaVu Sans fallback. No system font installation, TeX or external PDF tools are required for plotting.
 
 ```bash
-sudo apt-get install poppler-utils libcairo2 librsvg2-2 libglib2.0-0 fonts-dejavu-core fonts-liberation2
-python -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 # Additional dependency for CPU weight verification
@@ -18,7 +17,7 @@ python -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/
 ### Offline CPU verification (no GPU / API / weights download needed)
 
 ```bash
-# Reproduce all 15 vector PDFs (main text + appendix) from bundled summaries
+# Reproduce all 15 vector PDFs (main text and appendix) from the local records
 python figures/reproduce_all_figures.py --out-dir outputs/figures
 
 # Syntax check and offline tests
@@ -31,6 +30,18 @@ PYTHONPATH="$PWD" OMP_NUM_THREADS=1 python experiments/03_interventions/verify_w
 ```
 
 For the checksum step on macOS use `(cd weights && shasum -a 256 -c SHA256SUMS.txt)`. Use a separate CUDA environment for GPU runs.
+
+### Figure outputs
+
+The command writes the 15 single-page PDFs directly to the chosen directory. It checks panel alignment and page dimensions before replacing the outputs. Measurement readers in [figures/v41/measurements](figures/v41/measurements/) resolve `data/summary/` and `data/audit/` relative to the repository, independently of the working directory. They use the frozen results without loading any checkpoint or contacting a service.
+
+To select figures by manuscript number, pass the numbers as arguments. The optional `--extras` flag adds `PNG/` (600 dpi by default), `SVG/` (editable text with embedded font subsets) and `SVG_outlined/` (glyph outlines).
+
+```bash
+python figures/reproduce_all_figures.py 1 3 12 15 --out-dir outputs/selected --extras
+```
+
+In Figure 3, rows are operations and columns are models. The 341 cells comprise 152 blocked, 119 too hard, 48 solved in both orders, 11 partial drops and 11 unmeasured cells. Slashes appear only in the final row (`abc%97`). In Figure 15c, the dashed 20% chance level applies to the two five-way forced-choice rows. The last row uses open-ended exact match. A zero denotes a measured score and `n/a` denotes an unmeasured condition.
 
 ### What can be checked offline?
 

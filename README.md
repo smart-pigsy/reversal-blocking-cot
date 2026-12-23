@@ -6,6 +6,7 @@
   <strong>Boxuan Jiang</strong> &nbsp;·&nbsp;
   <strong>Lingyu Li</strong> &nbsp;·&nbsp;
   <strong>Yingyuan Pu</strong> &nbsp;·&nbsp;
+  <strong>Yang Yao</strong> &nbsp;·&nbsp;
   <strong>Yan Teng</strong> &nbsp;·&nbsp;
   <strong>Xia Hu</strong>
   <br>
@@ -47,10 +48,10 @@ We call this order-dependent failure **Reversal Blocking**, trace its white-box 
 
 ### 1. Universal Across 31 Models, 13 Families, and a 250× Scale Span
 
-Every one of the **31 Transformers from 13 families** we evaluate exhibits Reversal Blocking on at least one operation. Remarkably, **21 models from 10 families spanning 4B to 1T (250× in parameter count)** stall on the exact same set of elementary arithmetic operations (top-left terracotta slab). Scaling up clears individual operations, yet blocking reappears at each flagship or frontier model's own arithmetic boundary (bitwise XOR and modular products on the right).
+Every one of the **31 Transformers from 13 families** we evaluate exhibits Reversal Blocking on at least one operation. Remarkably, **21 models from 10 families spanning 4B to 1T (250× in parameter count)** stall on the exact same set of elementary arithmetic operations (terracotta dot cluster at the top left). Scaling up clears individual operations, yet blocking reappears at each flagship or frontier model's own arithmetic boundary (bitwise XOR and modular products at the lower right).
 
 <p align="center">
-  <img src="assets/fig3_31model_wall.png" alt="Reversal Blocking across 31 models and 13 families" width="96%">
+  <img src="assets/fig3_31model_wall.png" alt="Reversal Blocking across 13 families, with 11 operation rows and 31 model columns" width="96%">
 </p>
 
 ### 2. Computing a Result ≠ Being Able to Reuse It
@@ -85,18 +86,12 @@ Direct scratchpad-removal experiments on T steps remain future work. If future l
 
 ## Quick Start (CPU)
 
-Verified on Linux with Python 3.10. Install the system libraries and fonts first. On Debian or Ubuntu, run
-
-```bash
-sudo apt-get install poppler-utils libcairo2 librsvg2-2 libglib2.0-0 fonts-dejavu-core fonts-liberation2
-```
-
-The offline tests and figure scripts use `requirements.txt`. Verifying the bundled weights also requires CPU PyTorch. After setup, the commands below run without an API key or base checkpoint.
+Use Python 3.11 and the versions in [requirements.txt](requirements.txt) to reproduce the V4.1 figures. The renderer reads the local summaries and audit records and embeds the bundled Source Sans 3 fonts. Figure generation and tests run offline on CPU. The separate weight check uses CPU PyTorch.
 
 ```bash
 git clone https://github.com/smart-pigsy/reversal-blocking-cot.git
 cd reversal-blocking-cot
-python -m venv .venv && source .venv/bin/activate
+python3.11 -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cpu
 
@@ -126,7 +121,7 @@ For full GPU & API experiment commands across §§2–6, see **[REPRODUCE.md](RE
 | [`experiments/02_whitebox/`](experiments/02_whitebox/) | §§3–4 36-operator atlas, layerwise probes, L18 swaps, expert ablations, decimal clock |
 | [`experiments/03_interventions/`](experiments/03_interventions/) | §5 between-pass Coda feedback & strict 132-layer compiled Core write-back |
 | [`experiments/04_monitorability/`](experiments/04_monitorability/) | §6 free-form trace audits, 0.005% tail LoRA tuning, deep-E ladder & locked-slot swaps |
-| [`figures/`](figures/) | Standalone offline vector plotting scripts for all 15 figures |
+| [`figures/`](figures/) | V4.1 offline renderer, layouts and fonts for all 15 vector figures |
 | [`data/`](data/) | Frozen summary JSONs (`data/summary/`) and compact task banks (`data/tasks/`) |
 | [`data/audit/`](data/audit/) | Item-level evidence for Figures 1a, 1c and 12b and Table 15. Run `pytest tests/test_audit_records.py` offline. |
 | [`weights/`](weights/) | 12 bundled `.pt` files: 3 tail LoRA adapters + 9 compiled write-back modules ([guide](weights/README.md)) |
@@ -141,7 +136,7 @@ If you find this work useful, please cite:
 ```bibtex
 @misc{jiang2026reversalblocking,
   title  = {Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?},
-  author = {Boxuan Jiang and Lingyu Li and Yingyuan Pu and Yan Teng and Xia Hu},
+  author = {Boxuan Jiang and Lingyu Li and Yingyuan Pu and Yang Yao and Yan Teng and Xia Hu},
   year   = {2026},
   url    = {https://github.com/smart-pigsy/reversal-blocking-cot}
 }
@@ -149,4 +144,4 @@ If you find this work useful, please cite:
 
 ## License
 
-Code and data are released under the [Apache License 2.0](LICENSE). The bundled LoRA adapters (`weights/tail_lora/`) are also subject to the original licenses of their respective base models (`varloop`, `Qwen3.8-27B`, and `Dory-4B`).
+Code and data are released under the [Apache License 2.0](LICENSE). See the [Source Sans 3](figures/v41/fonts/LICENSE.md) and [DejaVu](figures/v41/fonts/LICENSE_DEJAVU.txt) licenses for font terms. The bundled LoRA adapters (`weights/tail_lora/`) are also subject to the original licenses of their respective base models (`varloop`, `Qwen3.8-27B`, and `Dory-4B`).

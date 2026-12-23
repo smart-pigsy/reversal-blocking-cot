@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import json
 import math
+
 import numpy as np
-from paths import SUMMARY
+
+from . import SUMMARY
 
 PROBE = SUMMARY / "nonloop.json"
 DORY = SUMMARY / "dory.json"
